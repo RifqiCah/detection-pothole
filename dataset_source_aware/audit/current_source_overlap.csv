@@ -1,0 +1,7 @@
+provisional_source_group,train_images,valid_images,test_images,total_images,total_objects,occupied_current_splits,cross_split_overlap
+UNRESOLVED_FRAME_SOURCE,21,0,4,25,35,"train,test",yes
+video_vid10,7,3,0,10,15,"train,valid",yes
+video_vid11,5,5,2,12,15,"train,valid,test",yes
+video_vid7,5,1,0,6,10,"train,valid",yes
+video_vid8,40,11,14,65,190,"train,valid,test",yes
+whatsapp_session_2026-10-18,21,1,1,23,67,"train,valid,test",yes

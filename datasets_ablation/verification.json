@@ -1,0 +1,10 @@
+{
+  "checked_at_utc": "2026-11-16T18:46:47.544765+00:00",
+  "existing_rgb_equivalence": {
+    "status": "passed",
+    "byte_identical_file_comparisons": 792
+  },
+  "training_images_per_configuration": 396,
+  "training_objects_per_configuration": 924,
+  "validation_and_test": "original, unmodified"
+}

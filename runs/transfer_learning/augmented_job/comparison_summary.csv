@@ -1,0 +1,2 @@
+experiment,selected_model,train_run_dir,selection_metric,selected_epoch,validation_precision,validation_recall,validation_f1,precision,recall,f1,mean_matched_iou,matched_iou_threshold,matched_iou_confidence
+augmented,/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/transfer_learning/augmented_job/augmented/weights/best_f1.pt,/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/transfer_learning/augmented_job/augmented,validation F1,45,0.72885,0.46667,0.5690116928198609,0.4915780054408612,0.5,0.49575323650135106,0.6958213759423392,0.5,0.25

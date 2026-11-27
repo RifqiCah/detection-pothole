@@ -1,0 +1,8 @@
+{
+  "selection_metric": "validation F1",
+  "epoch": 33,
+  "precision": 0.90486,
+  "recall": 0.6,
+  "f1": 0.7215501774251425,
+  "checkpoint": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/comparative_brightness15/augmented_job/augmented_brightness15/weights/best_f1.pt"
+}

@@ -1,0 +1,14 @@
+{
+  "created_at_utc": "2026-11-16T17:14:54.417508+00:00",
+  "source_train_images": 99,
+  "augmented_train_images": 396,
+  "augmentation_profile": "paper_brightness15",
+  "augmentation_reference": "https://doi.org/10.1007/s44163-025-00828-2",
+  "transformations": {
+    "rotation": "90 degrees clockwise",
+    "blur": "GaussianBlur kernel sampled per image from {(3,3), (5,5)}, sigma=0",
+    "brightness": "per-image multiplicative factor sampled uniformly from [0.85, 1.15] (-15% to +15%)"
+  },
+  "augmentation_seed": 42,
+  "validation_and_test": "original, unmodified"
+}

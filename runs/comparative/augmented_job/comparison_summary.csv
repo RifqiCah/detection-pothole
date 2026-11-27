@@ -1,0 +1,2 @@
+experiment,best_model,train_run_dir,precision,recall,f1,map50_iou50,map50_95,mean_matched_iou,matched_iou_threshold,matched_iou_confidence
+augmented,/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/comparative/augmented_job/augmented/weights/best.pt,/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/comparative/augmented_job/augmented,0.8898513046567115,0.5714285714285714,0.6959467082596832,0.6534319851239675,0.32196368795882474,0.7573592018452666,0.5,0.25

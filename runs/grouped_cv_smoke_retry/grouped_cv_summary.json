@@ -1,0 +1,75 @@
+{
+  "updated_at_utc": "2026-11-16T18:41:30.838637+00:00",
+  "protocol": {
+    "model": "yolo11n.pt",
+    "epochs": 1,
+    "image_size": 320,
+    "batch_size": 16,
+    "optimizer": "auto",
+    "patience": 0,
+    "seed": 42,
+    "deterministic": true,
+    "training_strategy": "full fine-tuning: no YOLO model layers frozen",
+    "frozen_model_layers": 0,
+    "checkpoint_selection": "maximum F1 on each fold's original validation images",
+    "online_augmentations": "disabled",
+    "cv_design": "conservative grouped 3-fold",
+    "rgb_offline_augmentations": [
+      "one rotation sampled per source image: 60% uniform[-15,+15] degrees, 20% clockwise 90 degrees, 20% counterclockwise 90 degrees",
+      "Gaussian blur kernel sampled from 3x3 or 5x5; sigma=0",
+      "per-image multiplicative factor sampled uniformly from [0.85, 1.15] (-15% to +15%)"
+    ],
+    "independent_test_set": "none; all 141 originals are evaluated once out-of-fold",
+    "provenance_limitation": "capture-event identity unavailable; grouping is conservative and filename-derived",
+    "mean_matched_iou_threshold": 0.5,
+    "mean_matched_iou_confidence": 0.25
+  },
+  "fold_design": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/folds/fold_design.json",
+  "results": [
+    {
+      "method": "baseline",
+      "fold": 1,
+      "selected_model": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/baseline_fold1/weights/best_f1.pt",
+      "train_run_dir": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/baseline_fold1",
+      "selection_metric": "validation F1",
+      "selected_epoch": 1,
+      "selected_validation_precision": 0.02283,
+      "selected_validation_recall": 0.05789,
+      "selected_validation_f1": 0.03274600346878097,
+      "validation_precision": 0.022768908960986677,
+      "validation_recall": 0.05789473684210526,
+      "validation_f1": 0.03268386841070969,
+      "mean_matched_iou": null,
+      "validation_images": 65,
+      "validation_objects": 190,
+      "training_images_or_entries": 76
+    }
+  ],
+  "aggregates": {
+    "baseline": {
+      "completed_folds": [
+        1
+      ],
+      "validation_precision": {
+        "macro_mean": 0.022768908960986677,
+        "sample_standard_deviation": null,
+        "image_weighted_mean": 0.022768908960986677
+      },
+      "validation_recall": {
+        "macro_mean": 0.05789473684210526,
+        "sample_standard_deviation": null,
+        "image_weighted_mean": 0.05789473684210526
+      },
+      "validation_f1": {
+        "macro_mean": 0.03268386841070969,
+        "sample_standard_deviation": null,
+        "image_weighted_mean": 0.03268386841070969
+      },
+      "mean_matched_iou": {
+        "macro_mean": null,
+        "sample_standard_deviation": null,
+        "image_weighted_mean": null
+      }
+    }
+  }
+}

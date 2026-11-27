@@ -1,0 +1,37 @@
+{
+  "protocol": {
+    "model": "yolo11n.pt",
+    "epochs": 100,
+    "image_size": 640,
+    "batch_size": 16,
+    "optimizer": "auto",
+    "seed": 42,
+    "training_strategy": "feature extraction: YOLO11n layers 0-22 frozen; Detect head layer 23 trainable",
+    "frozen_model_layers": 23,
+    "checkpoint_selection": "maximum F1 on the original validation split",
+    "offline_augmentations": [
+      "90-degree rotation",
+      "Gaussian blur kernel sampled from 3x3 or 5x5",
+      "brightness offset sampled from -30..-15 or +15..+30"
+    ],
+    "validation_and_test": "original, unmodified"
+  },
+  "results": [
+    {
+      "experiment": "baseline",
+      "selected_model": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/transfer_learning/baseline_job/baseline/weights/best_f1.pt",
+      "train_run_dir": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/transfer_learning/baseline_job/baseline",
+      "selection_metric": "validation F1",
+      "selected_epoch": 35,
+      "validation_precision": 0.51097,
+      "validation_recall": 0.44124,
+      "validation_f1": 0.47355184843679443,
+      "precision": 0.5527432461081596,
+      "recall": 0.4107142857142857,
+      "f1": 0.47126010230940957,
+      "mean_matched_iou": 0.7227123318677109,
+      "matched_iou_threshold": 0.5,
+      "matched_iou_confidence": 0.25
+    }
+  ]
+}

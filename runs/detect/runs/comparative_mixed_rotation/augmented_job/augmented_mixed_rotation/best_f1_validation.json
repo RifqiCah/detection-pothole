@@ -1,0 +1,8 @@
+{
+  "selection_metric": "validation F1",
+  "epoch": 77,
+  "precision": 0.75698,
+  "recall": 0.62301,
+  "f1": 0.68349206849325,
+  "checkpoint": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/comparative_mixed_rotation/augmented_job/augmented_mixed_rotation/weights/best_f1.pt"
+}

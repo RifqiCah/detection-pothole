@@ -1,0 +1,39 @@
+{
+  "protocol": {
+    "model": "yolo11n.pt",
+    "epochs": 100,
+    "image_size": 640,
+    "batch_size": 16,
+    "optimizer": "auto",
+    "seed": 42,
+    "training_strategy": "full fine-tuning: no YOLO model layers frozen",
+    "frozen_model_layers": 0,
+    "checkpoint_selection": "maximum F1 on the original validation split",
+    "augmentation_profile": "paper_mixed_rotation",
+    "augmentation_reference": "rotation/brightness: https://doi.org/10.1007/s44163-025-00828-2; mild rotation/blur: https://doi.org/10.1038/s41598-026-64199-z; rotation probabilities are an explicit experimental assumption",
+    "offline_augmentations": [
+      "one rotation sampled per source image: 60% uniform[-15,+15] degrees, 20% clockwise 90 degrees, 20% counterclockwise 90 degrees",
+      "Gaussian blur kernel sampled from 3x3 or 5x5",
+      "per-image multiplicative factor sampled uniformly from [0.85, 1.15] (-15% to +15%)"
+    ],
+    "validation_and_test": "original, unmodified"
+  },
+  "results": [
+    {
+      "experiment": "augmented_mixed_rotation",
+      "selected_model": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/comparative_mixed_rotation/augmented_job/augmented_mixed_rotation/weights/best_f1.pt",
+      "train_run_dir": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/comparative_mixed_rotation/augmented_job/augmented_mixed_rotation",
+      "selection_metric": "validation F1",
+      "selected_epoch": 77,
+      "validation_precision": 0.75698,
+      "validation_recall": 0.62301,
+      "validation_f1": 0.68349206849325,
+      "precision": 0.9441640269216774,
+      "recall": 0.6039881600117293,
+      "f1": 0.7367026293445639,
+      "mean_matched_iou": 0.761668025603433,
+      "matched_iou_threshold": 0.5,
+      "matched_iou_confidence": 0.25
+    }
+  ]
+}

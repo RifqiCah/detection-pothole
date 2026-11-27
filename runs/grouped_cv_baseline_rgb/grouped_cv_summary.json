@@ -1,0 +1,208 @@
+{
+  "updated_at_utc": "2026-11-16T19:00:56.010594+00:00",
+  "protocol": {
+    "model": "yolo11n.pt",
+    "epochs": 100,
+    "image_size": 640,
+    "batch_size": 16,
+    "optimizer": "auto",
+    "patience": 0,
+    "seed": 42,
+    "deterministic": true,
+    "training_strategy": "full fine-tuning: no YOLO model layers frozen",
+    "frozen_model_layers": 0,
+    "checkpoint_selection": "maximum F1 on each fold's original validation images",
+    "online_augmentations": "disabled",
+    "cv_design": "conservative grouped 3-fold",
+    "rgb_offline_augmentations": [
+      "one rotation sampled per source image: 60% uniform[-15,+15] degrees, 20% clockwise 90 degrees, 20% counterclockwise 90 degrees",
+      "Gaussian blur kernel sampled from 3x3 or 5x5; sigma=0",
+      "per-image multiplicative factor sampled uniformly from [0.85, 1.15] (-15% to +15%)"
+    ],
+    "independent_test_set": "none; all 141 originals are evaluated once out-of-fold",
+    "provenance_limitation": "capture-event identity unavailable; grouping is conservative and filename-derived",
+    "mean_matched_iou_threshold": 0.5,
+    "mean_matched_iou_confidence": 0.25
+  },
+  "fold_design": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/folds/fold_design.json",
+  "results": [
+    {
+      "method": "baseline",
+      "fold": 1,
+      "selected_model": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/baseline_fold1/weights/best_f1.pt",
+      "train_run_dir": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/baseline_fold1",
+      "selection_metric": "validation F1",
+      "selected_epoch": 58,
+      "selected_validation_precision": 0.18438,
+      "selected_validation_recall": 0.16842,
+      "selected_validation_f1": 0.17603899999999997,
+      "validation_precision": 0.18486126155551116,
+      "validation_recall": 0.16842105263157894,
+      "validation_f1": 0.17625862949648086,
+      "mean_matched_iou": 0.6592607453114842,
+      "validation_images": 65,
+      "validation_objects": 190,
+      "training_images_or_entries": 76
+    },
+    {
+      "method": "baseline",
+      "fold": 2,
+      "selected_model": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/baseline_fold2/weights/best_f1.pt",
+      "train_run_dir": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/baseline_fold2",
+      "selection_metric": "validation F1",
+      "selected_epoch": 38,
+      "selected_validation_precision": 0.16118,
+      "selected_validation_recall": 0.16667,
+      "selected_validation_f1": 0.16387903370443802,
+      "validation_precision": 0.23886703339679607,
+      "validation_recall": 0.16666666666666666,
+      "validation_f1": 0.19633964933897832,
+      "mean_matched_iou": 0.7697492253117091,
+      "validation_images": 41,
+      "validation_objects": 60,
+      "training_images_or_entries": 100
+    },
+    {
+      "method": "baseline",
+      "fold": 3,
+      "selected_model": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/baseline_fold3/weights/best_f1.pt",
+      "train_run_dir": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/baseline_fold3",
+      "selection_metric": "validation F1",
+      "selected_epoch": 49,
+      "selected_validation_precision": 0.26662,
+      "selected_validation_recall": 0.13415,
+      "selected_validation_f1": 0.17849176834593408,
+      "validation_precision": 0.21498800379099847,
+      "validation_recall": 0.12195121951219512,
+      "validation_f1": 0.1556247977648626,
+      "mean_matched_iou": 0.7251688424049957,
+      "validation_images": 35,
+      "validation_objects": 82,
+      "training_images_or_entries": 106
+    },
+    {
+      "method": "rgb",
+      "fold": 1,
+      "selected_model": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/rgb_fold1/weights/best_f1.pt",
+      "train_run_dir": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/rgb_fold1",
+      "selection_metric": "validation F1",
+      "selected_epoch": 17,
+      "selected_validation_precision": 0.35206,
+      "selected_validation_recall": 0.23451,
+      "selected_validation_f1": 0.2815063525239954,
+      "validation_precision": 0.3448722969049101,
+      "validation_recall": 0.22631578947368422,
+      "validation_f1": 0.273290175348316,
+      "mean_matched_iou": 0.6929036871680501,
+      "validation_images": 65,
+      "validation_objects": 190,
+      "training_images_or_entries": 304
+    },
+    {
+      "method": "rgb",
+      "fold": 2,
+      "selected_model": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/rgb_fold2/weights/best_f1.pt",
+      "train_run_dir": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/rgb_fold2",
+      "selection_metric": "validation F1",
+      "selected_epoch": 17,
+      "selected_validation_precision": 0.51124,
+      "selected_validation_recall": 0.1,
+      "selected_validation_f1": 0.16727962829657744,
+      "validation_precision": 0.7022673076460832,
+      "validation_recall": 0.1,
+      "validation_f1": 0.17507065312348125,
+      "mean_matched_iou": 0.8587954308827813,
+      "validation_images": 41,
+      "validation_objects": 60,
+      "training_images_or_entries": 400
+    },
+    {
+      "method": "rgb",
+      "fold": 3,
+      "selected_model": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/rgb_fold3/weights/best_f1.pt",
+      "train_run_dir": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/rgb_fold3",
+      "selection_metric": "validation F1",
+      "selected_epoch": 13,
+      "selected_validation_precision": 0.55149,
+      "selected_validation_recall": 0.15854,
+      "selected_validation_f1": 0.24628036730842356,
+      "validation_precision": 0.568086108590404,
+      "validation_recall": 0.13414634146341464,
+      "validation_f1": 0.21704116093681045,
+      "mean_matched_iou": 0.6726404910511208,
+      "validation_images": 35,
+      "validation_objects": 82,
+      "training_images_or_entries": 424
+    }
+  ],
+  "aggregates": {
+    "baseline": {
+      "completed_folds": [
+        1,
+        2,
+        3
+      ],
+      "validation_precision": {
+        "macro_mean": 0.21290543291443523,
+        "sample_standard_deviation": 0.027063049978433004,
+        "image_weighted_mean": 0.2080433369011476
+      },
+      "validation_recall": {
+        "macro_mean": 0.15234631293681358,
+        "sample_standard_deviation": 0.026337534921608233,
+        "image_weighted_mean": 0.15637584707314037
+      },
+      "validation_f1": {
+        "macro_mean": 0.17607435886677392,
+        "sample_standard_deviation": 0.02035805126784727,
+        "image_weighted_mean": 0.1769759181697841
+      },
+      "mean_matched_iou": {
+        "macro_mean": 0.7180596043427296,
+        "sample_standard_deviation": 0.05558625731742969,
+        "image_weighted_mean": 0.7077487671432723
+      }
+    },
+    "rgb": {
+      "completed_folds": [
+        1,
+        2,
+        3
+      ],
+      "validation_precision": {
+        "macro_mean": 0.5384085710471325,
+        "sample_standard_deviation": 0.18053632765082223,
+        "image_weighted_mean": 0.5042033525742745
+      },
+      "validation_recall": {
+        "macro_mean": 0.15348737697903295,
+        "sample_standard_deviation": 0.0653412305416904,
+        "image_weighted_mean": 0.16670672529793606
+      },
+      "validation_f1": {
+        "macro_mean": 0.22180066313620256,
+        "sample_standard_deviation": 0.049282433811736776,
+        "image_weighted_mean": 0.2307673674361109
+      },
+      "mean_matched_iou": {
+        "macro_mean": 0.7414465363673174,
+        "sample_standard_deviation": 0.10213090405072989,
+        "image_weighted_mean": 0.7361118405596206
+      }
+    },
+    "paired_rgb_minus_baseline_f1": {
+      "folds": [
+        1,
+        2,
+        3
+      ],
+      "differences": [
+        0.09703154585183515,
+        -0.021268996215497077,
+        0.061416363171947846
+      ],
+      "mean_difference": 0.04572630426942864,
+      "rgb_wins": 2
+    }
+  }
+}

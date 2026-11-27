@@ -1,0 +1,31 @@
+{
+  "protocol": {
+    "model": "yolo11n.pt",
+    "epochs": 100,
+    "image_size": 640,
+    "batch_size": 16,
+    "optimizer": "auto",
+    "seed": 42,
+    "offline_augmentations": [
+      "90-degree rotation",
+      "Gaussian blur kernel sampled from 3x3 or 5x5",
+      "brightness offset sampled from -30..-15 or +15..+30"
+    ],
+    "validation_and_test": "original, unmodified"
+  },
+  "results": [
+    {
+      "experiment": "augmented",
+      "best_model": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/comparative/augmented_job/augmented/weights/best.pt",
+      "train_run_dir": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/comparative/augmented_job/augmented",
+      "precision": 0.8898513046567115,
+      "recall": 0.5714285714285714,
+      "f1": 0.6959467082596832,
+      "map50_iou50": 0.6534319851239675,
+      "map50_95": 0.32196368795882474,
+      "mean_matched_iou": 0.7573592018452666,
+      "matched_iou_threshold": 0.5,
+      "matched_iou_confidence": 0.25
+    }
+  ]
+}

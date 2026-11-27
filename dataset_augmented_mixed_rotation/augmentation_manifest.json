@@ -1,0 +1,23 @@
+{
+  "created_at_utc": "2026-11-16T17:37:15.694667+00:00",
+  "source_train_images": 99,
+  "augmented_train_images": 396,
+  "augmentation_profile": "paper_mixed_rotation",
+  "augmentation_reference": "rotation/brightness: https://doi.org/10.1007/s44163-025-00828-2; mild rotation/blur: https://doi.org/10.1038/s41598-026-64199-z; rotation probabilities are an explicit experimental assumption",
+  "transformations": {
+    "rotation": "one rotation sampled per source image: 60% uniform[-15,+15] degrees, 20% clockwise 90 degrees, 20% counterclockwise 90 degrees",
+    "rotation_realized_counts": {
+      "mild_-15_to_+15": 61,
+      "clockwise_90": 21,
+      "counterclockwise_90": 17
+    },
+    "mild_rotation_realized_range_degrees": [
+      -14.779131907469834,
+      14.1209407318471
+    ],
+    "blur": "GaussianBlur kernel sampled per image from {(3,3), (5,5)}, sigma=0",
+    "brightness": "per-image multiplicative factor sampled uniformly from [0.85, 1.15] (-15% to +15%)"
+  },
+  "augmentation_seed": 42,
+  "validation_and_test": "original, unmodified"
+}

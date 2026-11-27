@@ -1,0 +1,85 @@
+Fold 1: train=76 originals (304 RGB entries), val=65; val groups=['video_vid8']
+Fold 2: train=100 originals (400 RGB entries), val=41; val groups=['UNRESOLVED_FRAME_SOURCE', 'video_vid10', 'video_vid7']
+Fold 3: train=106 originals (424 RGB entries), val=35; val groups=['video_vid11', 'whatsapp_session_2026-10-18']
+
+========================================================================
+Memulai baseline_fold1
+========================================================================
+Ultralytics 8.4.215 🚀 Python-3.12.3 torch-2.15.0+cu132 CUDA:1 (NVIDIA GeForce RTX 3060, 11910MiB)
+[34m[1mengine/trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=16, bgr=0.0, box=7.5, cache=False, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=/mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/folds/fold_1/baseline/data.yaml, degrees=0.0, deterministic=True, device=1, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=1, erasing=0.0, exist_ok=False, fliplr=0.0, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.0, hsv_s=0.0, hsv_v=0.0, imgsz=320, iou=None, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=yolo11n.pt, momentum=0.937, mosaic=0.0, multi_scale=0.0, name=baseline_fold1, nbs=64, nms=None, opset=None, optimize=False, optimizer=auto, overlap_mask=True, patience=0, perspective=0.0, plots=True, pose=12.0, pretrained=True, profile=False, project=/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry, quantize=None, rect=False, resume=False, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/baseline_fold1, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.0, seed=42, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, tile=False, time=None, tracker=tracktrack.yaml, translate=0.0, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=2, workspace=None
+Overriding model.yaml nc=80 with nc=1
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  2                  -1  1      6640  ultralytics.nn.modules.block.C3k2            [32, 64, 1, False, 0.25]      
+  3                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+  4                  -1  1     26080  ultralytics.nn.modules.block.C3k2            [64, 128, 1, False, 0.25]     
+  5                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+  6                  -1  1     87040  ultralytics.nn.modules.block.C3k2            [128, 128, 1, True]           
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  8                  -1  1    346112  ultralytics.nn.modules.block.C3k2            [256, 256, 1, True]           
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5]                 
+ 10                  -1  1    249728  ultralytics.nn.modules.block.C2PSA           [256, 256, 1]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  1    111296  ultralytics.nn.modules.block.C3k2            [384, 128, 1, False]          
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  1     32096  ultralytics.nn.modules.block.C3k2            [256, 64, 1, False]           
+ 17                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  1     86720  ultralytics.nn.modules.block.C3k2            [192, 128, 1, False]          
+ 20                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1    378880  ultralytics.nn.modules.block.C3k2            [384, 256, 1, True]           
+ 23        [16, 19, 22]  1    430867  ultralytics.nn.modules.head.Detect           [1, 16, None, [64, 128, 256]] 
+YOLO11n summary: 181 layers, 2,590,035 parameters, 2,590,019 gradients, 6.5 GFLOPs
+
+Transferred 493/499 items from pretrained weights
+Freezing layer 'model.23.dfl.conv.weight'
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed ✅
+[34m[1mtrain: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 3341.5±2723.5 MB/s, size: 266.1 KB)
+[K[34m[1mtrain: [0mScanning /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/all/labels... 76 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 76/76 4.0Kit/s 0.0s
+[34m[1mtrain: [0mNew cache created: /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/all/labels.cache
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 3926.0±779.8 MB/s, size: 82.4 KB)
+[K[34m[1mval: [0mScanning /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/all/labels... 65 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 65/65 4.2Kit/s 0.0s
+[34m[1mval: [0mNew cache created: /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/all/labels.cache
+[34m[1moptimizer:[0m 'optimizer=auto' found, ignoring 'lr0=0.01' and determining best 'optimizer' and 'lr0' automatically... 
+[34m[1moptimizer:[0m AdamW(lr=0.002, momentum=0.9) with parameter groups 81 weight(decay=0.0), 88 weight(decay=0.0005), 87 bias(decay=0.0)
+Plotting labels to /mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/baseline_fold1/labels.jpg... 
+Using 76 train, 65 val images for fraction=1.0 at imgsz=320
+Using 2 dataloader workers
+Logging results to [1m/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/baseline_fold1[0m
+Starting training for 1 epochs...
+Closing dataloader mosaic
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+[K        1/1     0.537G      2.848      6.027      2.433         36        320: 0% ──────────── 0/5  1.6s[K        1/1     0.576G      2.975       8.17       2.45         29        320: 40% ━━━━╸─────── 2/5 5.0it/s 1.7s<0.6s[K        1/1     0.576G      2.964      7.834       2.48         28        320: 60% ━━━━━━━───── 3/5 5.8it/s 1.8s<0.3s[K        1/1     0.576G      2.899      7.628      2.471         24        320: 80% ━━━━━━━━━╸── 4/5 4.3it/s 2.9s<0.2s[K        1/1     0.576G      2.899      7.628      2.471         24        320: 100% ━━━━━━━━━━━━ 5/5 1.7it/s 2.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━━──────── 1/3 1.0s/it 0.3s<2.1s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 66% ━━━━━━━━──── 2/3 3.5it/s 0.4s<0.3s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 3/3 5.1it/s 0.6s
+                   all         65        190     0.0228     0.0579     0.0161      0.004
+Checkpoint F1 validation terbaik: epoch 1, F1=0.0327
+
+1 epochs completed in 0.001 hours.
+Optimizer stripped from /mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/baseline_fold1/weights/last.pt, 5.5MB
+Optimizer stripped from /mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/baseline_fold1/weights/best.pt, 5.5MB
+
+Validating /mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/baseline_fold1/weights/best.pt...
+Ultralytics 8.4.215 🚀 Python-3.12.3 torch-2.15.0+cu132 CUDA:1 (NVIDIA GeForce RTX 3060, 11910MiB)
+YOLO11n summary (fused): 101 layers, 2,597,051 parameters, 0 gradients, 6.4 GFLOPs
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 66% ━━━━━━━━──── 2/3 3.4it/s 0.2s<0.3s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 3/3 13.5it/s 0.2s
+                   all         65        190     0.0229     0.0579     0.0162    0.00405
+Speed: 0.1ms preprocess, 1.2ms inference, 0.0ms loss, 0.9ms postprocess per image
+Results saved to [1m/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/baseline_fold1[0m
+Ultralytics 8.4.215 🚀 Python-3.12.3 torch-2.15.0+cu132 CUDA:1 (NVIDIA GeForce RTX 3060, 11910MiB)
+YOLO11n summary (fused): 101 layers, 2,597,051 parameters, 0 gradients, 6.4 GFLOPs
+[34m[1mval: [0mFast image access ✅ (ping: 0.0±0.0 ms, read: 4055.8±495.1 MB/s, size: 90.2 KB)
+[K[34m[1mval: [0mScanning /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/all/labels.cache... 65 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 65/65 38.9Mit/s 0.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 1/5 1.9it/s 0.2s<2.1s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 60% ━━━━━━━───── 3/5 5.8it/s 0.3s<0.3s[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 5/5 13.4it/s 0.4s
+                   all         65        190     0.0228     0.0579      0.016      0.004
+Speed: 0.1ms preprocess, 1.8ms inference, 0.0ms loss, 0.9ms postprocess per image
+Results saved to [1m/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/fold_evaluations/baseline_fold1[0m
+Ringkasan progres: /mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/grouped_cv_summary.json
+Ringkasan progres: /mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_smoke_retry/grouped_cv_summary.json
+Seluruh method/fold yang diminta selesai.

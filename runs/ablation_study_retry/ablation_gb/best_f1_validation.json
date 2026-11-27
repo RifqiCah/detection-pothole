@@ -1,0 +1,8 @@
+{
+  "selection_metric": "validation F1",
+  "epoch": 21,
+  "precision": 0.85451,
+  "recall": 0.55556,
+  "f1": 0.6733446929585056,
+  "checkpoint": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/ablation_study_retry/ablation_gb/weights/best_f1.pt"
+}

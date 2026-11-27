@@ -1,0 +1,14 @@
+path: /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['pothole']
+
+roboflow:
+  workspace: jokos-workspace-e6y1g
+  project: pothole-detection-combined
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/jokos-workspace-e6y1g/pothole-detection-combined/dataset/1

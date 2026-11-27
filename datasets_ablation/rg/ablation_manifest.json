@@ -1,0 +1,18 @@
+{
+  "created_at_utc": "2026-11-16T18:11:47.718501+00:00",
+  "configuration": "RG",
+  "enabled_transformations": [
+    "blur",
+    "rotation"
+  ],
+  "entries_per_source": {
+    "original": "original",
+    "rotation_slot": "rotation",
+    "blur_slot": "blur",
+    "brightness_slot": "original control copy"
+  },
+  "source_train_images": 99,
+  "training_entries": 396,
+  "augmentation_seed": 42,
+  "validation_and_test": "original, unmodified"
+}

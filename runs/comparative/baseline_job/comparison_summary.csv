@@ -1,0 +1,2 @@
+experiment,best_model,train_run_dir,precision,recall,f1,map50_iou50,map50_95,mean_matched_iou,matched_iou_threshold,matched_iou_confidence
+baseline,/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/comparative/baseline_job/baseline/weights/best.pt,/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/detect/runs/comparative/baseline_job/baseline,0.7084013994160862,0.4339244023306116,0.5381873601765254,0.5077681941789954,0.1761725390111953,0.7146578393826412,0.5,0.25

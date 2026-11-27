@@ -1,0 +1,6 @@
+path: /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/folds/fold_2/rgb
+train: /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/folds/fold_2/rgb/train.txt
+val: /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset_source_aware/folds/fold_2/rgb/val.txt
+nc: 1
+names:
+- pothole

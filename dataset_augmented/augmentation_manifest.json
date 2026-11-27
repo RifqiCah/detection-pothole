@@ -1,0 +1,12 @@
+{
+  "created_at_utc": "2026-11-16T16:15:08.577644+00:00",
+  "source_train_images": 99,
+  "augmented_train_images": 396,
+  "transformations": {
+    "rotation": "90 degrees clockwise",
+    "blur": "GaussianBlur kernel sampled per image from {(3,3), (5,5)}, sigma=0",
+    "brightness": "per-image offset sampled from {-30..-15, +15..+30}"
+  },
+  "augmentation_seed": 42,
+  "validation_and_test": "original, unmodified"
+}

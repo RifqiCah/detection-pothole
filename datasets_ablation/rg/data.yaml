@@ -1,0 +1,7 @@
+path: /mnt/home/rifqicahyono/experiments/pothole_yolo11/datasets_ablation/rg
+train: train/images
+val: /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset/valid/images
+test: /mnt/home/rifqicahyono/experiments/pothole_yolo11/dataset/test/images
+nc: 1
+names:
+- pothole

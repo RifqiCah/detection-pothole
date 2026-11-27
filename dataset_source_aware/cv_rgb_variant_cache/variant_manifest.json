@@ -1,0 +1,2273 @@
+{
+  "created_at_utc": "2026-11-16T18:40:23.521090+00:00",
+  "seed": 42,
+  "source_images": 141,
+  "generated_entries": 564,
+  "augmentation_profile": "paper_mixed_rotation",
+  "rotation": "60% uniform[-15,+15], 20% clockwise 90, 20% counterclockwise 90",
+  "rotation_realized_counts": {
+    "mild_-15_to_+15": 82,
+    "clockwise_90": 30,
+    "counterclockwise_90": 29
+  },
+  "blur": "Gaussian blur kernel sampled from 3x3 or 5x5; sigma=0",
+  "brightness": "multiplicative factor sampled uniformly from [0.85,1.15]",
+  "records": [
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-17-31_jpeg.rf.831447c70ee8a92d4e609932152979a3.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-17-31_jpeg.rf.831447c70ee8a92d4e609932152979a3__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-17-31_jpeg.rf.831447c70ee8a92d4e609932152979a3__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-17-31_jpeg.rf.831447c70ee8a92d4e609932152979a3__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-17-31_jpeg.rf.831447c70ee8a92d4e609932152979a3__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.1075793759734147
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-18-19_jpeg.rf.93495240fd440c39aa7e5073f8634275.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-18-19_jpeg.rf.93495240fd440c39aa7e5073f8634275__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-18-19_jpeg.rf.93495240fd440c39aa7e5073f8634275__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-18-19_jpeg.rf.93495240fd440c39aa7e5073f8634275__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-18-19_jpeg.rf.93495240fd440c39aa7e5073f8634275__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8782532043662948
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-19-30_jpeg.rf.27e7ebed24ed457ae37e889cb468b1a2.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-19-30_jpeg.rf.27e7ebed24ed457ae37e889cb468b1a2__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-19-30_jpeg.rf.27e7ebed24ed457ae37e889cb468b1a2__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-19-30_jpeg.rf.27e7ebed24ed457ae37e889cb468b1a2__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-19-30_jpeg.rf.27e7ebed24ed457ae37e889cb468b1a2__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.085819291583086
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-20-15_jpeg.rf.9cf5706f4a3865ff0880fc2631e4fb1f.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-20-15_jpeg.rf.9cf5706f4a3865ff0880fc2631e4fb1f__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-20-15_jpeg.rf.9cf5706f4a3865ff0880fc2631e4fb1f__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-20-15_jpeg.rf.9cf5706f4a3865ff0880fc2631e4fb1f__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-20-15_jpeg.rf.9cf5706f4a3865ff0880fc2631e4fb1f__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -1.4884218631329862,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9612394072697743
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-21-07_jpeg.rf.5b5b4c61930bc42d41db19fd04ae6939.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-21-07_jpeg.rf.5b5b4c61930bc42d41db19fd04ae6939__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-21-07_jpeg.rf.5b5b4c61930bc42d41db19fd04ae6939__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-21-07_jpeg.rf.5b5b4c61930bc42d41db19fd04ae6939__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-21-07_jpeg.rf.5b5b4c61930bc42d41db19fd04ae6939__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.096828483981249
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-21-18_jpeg.rf.997da3a5db0979cbf50065ac77e5ca92.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-21-18_jpeg.rf.997da3a5db0979cbf50065ac77e5ca92__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-21-18_jpeg.rf.997da3a5db0979cbf50065ac77e5ca92__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-21-18_jpeg.rf.997da3a5db0979cbf50065ac77e5ca92__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-21-18_jpeg.rf.997da3a5db0979cbf50065ac77e5ca92__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -8.182838346456693,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0163754361047503
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-21-40_jpeg.rf.dc0b40efa0e0d740e5a4b31693a490b0.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-21-40_jpeg.rf.dc0b40efa0e0d740e5a4b31693a490b0__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-21-40_jpeg.rf.dc0b40efa0e0d740e5a4b31693a490b0__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-21-40_jpeg.rf.dc0b40efa0e0d740e5a4b31693a490b0__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-21-40_jpeg.rf.dc0b40efa0e0d740e5a4b31693a490b0__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 9.828935159777462,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0774263220256122
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-22-18_jpeg.rf.71818c53ba3e38716270aa08e478de48.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-22-18_jpeg.rf.71818c53ba3e38716270aa08e478de48__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-22-18_jpeg.rf.71818c53ba3e38716270aa08e478de48__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-22-18_jpeg.rf.71818c53ba3e38716270aa08e478de48__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-22-18_jpeg.rf.71818c53ba3e38716270aa08e478de48__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 14.1209407318471,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.1179363363966592
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-23-18_jpeg.rf.88aa0430d50e1e7a5a90a1ab55bded32.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-23-18_jpeg.rf.88aa0430d50e1e7a5a90a1ab55bded32__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-23-18_jpeg.rf.88aa0430d50e1e7a5a90a1ab55bded32__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-23-18_jpeg.rf.88aa0430d50e1e7a5a90a1ab55bded32__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-23-18_jpeg.rf.88aa0430d50e1e7a5a90a1ab55bded32__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9900163011181102
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-23-57_jpeg.rf.c945c651c5f20cc4683494087b78e017.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-23-57_jpeg.rf.c945c651c5f20cc4683494087b78e017__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-23-57_jpeg.rf.c945c651c5f20cc4683494087b78e017__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-23-57_jpeg.rf.c945c651c5f20cc4683494087b78e017__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-23-57_jpeg.rf.c945c651c5f20cc4683494087b78e017__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -10.371315237973565,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0549146859727363
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-24-16_jpeg.rf.bf49d9d4d5c66816f9986eba1e4b280e.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-24-16_jpeg.rf.bf49d9d4d5c66816f9986eba1e4b280e__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-24-16_jpeg.rf.bf49d9d4d5c66816f9986eba1e4b280e__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-24-16_jpeg.rf.bf49d9d4d5c66816f9986eba1e4b280e__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-24-16_jpeg.rf.bf49d9d4d5c66816f9986eba1e4b280e__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9477476074414455
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-24-39_jpeg.rf.73627fd94325b98270bcbd19a7a6bdde.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-24-39_jpeg.rf.73627fd94325b98270bcbd19a7a6bdde__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-24-39_jpeg.rf.73627fd94325b98270bcbd19a7a6bdde__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-24-39_jpeg.rf.73627fd94325b98270bcbd19a7a6bdde__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-24-39_jpeg.rf.73627fd94325b98270bcbd19a7a6bdde__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -0.9133256617257626,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9068414077252857
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-24-52_jpeg.rf.a852d7933f55306651aaac17baa8dc23.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-24-52_jpeg.rf.a852d7933f55306651aaac17baa8dc23__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-24-52_jpeg.rf.a852d7933f55306651aaac17baa8dc23__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-24-52_jpeg.rf.a852d7933f55306651aaac17baa8dc23__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-24-52_jpeg.rf.a852d7933f55306651aaac17baa8dc23__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -0.7288522132219875,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.050944198404753
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-25-22_jpeg.rf.520352505028e29f2d579bc01ca16f73.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-25-22_jpeg.rf.520352505028e29f2d579bc01ca16f73__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-25-22_jpeg.rf.520352505028e29f2d579bc01ca16f73__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-25-22_jpeg.rf.520352505028e29f2d579bc01ca16f73__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-25-22_jpeg.rf.520352505028e29f2d579bc01ca16f73__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 9.980345881735122,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0600795306006747
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-27-40_jpeg.rf.45cad0b005953af6476d1e544471ee42.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-27-40_jpeg.rf.45cad0b005953af6476d1e544471ee42__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-27-40_jpeg.rf.45cad0b005953af6476d1e544471ee42__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-27-40_jpeg.rf.45cad0b005953af6476d1e544471ee42__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-27-40_jpeg.rf.45cad0b005953af6476d1e544471ee42__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 9.967794041856031,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9662435137090523
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-28-07_jpeg.rf.5c7c7a7deaa223140ef0415e673e3dce.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-28-07_jpeg.rf.5c7c7a7deaa223140ef0415e673e3dce__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-28-07_jpeg.rf.5c7c7a7deaa223140ef0415e673e3dce__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-28-07_jpeg.rf.5c7c7a7deaa223140ef0415e673e3dce__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-28-07_jpeg.rf.5c7c7a7deaa223140ef0415e673e3dce__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 5.474865119249266,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8919257450827929
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-13-28-34_jpeg.rf.dd44cc49a992b307449e2f7bb3662b44.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-13-28-34_jpeg.rf.dd44cc49a992b307449e2f7bb3662b44__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-13-28-34_jpeg.rf.dd44cc49a992b307449e2f7bb3662b44__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-13-28-34_jpeg.rf.dd44cc49a992b307449e2f7bb3662b44__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-13-28-34_jpeg.rf.dd44cc49a992b307449e2f7bb3662b44__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -14.779131907469834,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0494552569776097
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-5-07-09-PM-1-_jpeg.rf.0b217e7578adf46f161298c173c84f83.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-5-07-09-PM-1-_jpeg.rf.0b217e7578adf46f161298c173c84f83__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-5-07-09-PM-1-_jpeg.rf.0b217e7578adf46f161298c173c84f83__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-5-07-09-PM-1-_jpeg.rf.0b217e7578adf46f161298c173c84f83__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-5-07-09-PM-1-_jpeg.rf.0b217e7578adf46f161298c173c84f83__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0842187093065903
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-5-07-09-PM_jpeg.rf.c1704627f945c96c65bc3c2e391ddb30.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-5-07-09-PM_jpeg.rf.c1704627f945c96c65bc3c2e391ddb30__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-5-07-09-PM_jpeg.rf.c1704627f945c96c65bc3c2e391ddb30__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-5-07-09-PM_jpeg.rf.c1704627f945c96c65bc3c2e391ddb30__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-5-07-09-PM_jpeg.rf.c1704627f945c96c65bc3c2e391ddb30__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 2.0622358785868116,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.884359022060792
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-5-07-10-PM-1-_jpeg.rf.37a1015b16ff7f2ecfc90527b4daedb6.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-5-07-10-PM-1-_jpeg.rf.37a1015b16ff7f2ecfc90527b4daedb6__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-5-07-10-PM-1-_jpeg.rf.37a1015b16ff7f2ecfc90527b4daedb6__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-5-07-10-PM-1-_jpeg.rf.37a1015b16ff7f2ecfc90527b4daedb6__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-5-07-10-PM-1-_jpeg.rf.37a1015b16ff7f2ecfc90527b4daedb6__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9913288618429397
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-5-07-10-PM_jpeg.rf.ac57c9d544289134d19cd0b523cfe2ba.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-5-07-10-PM_jpeg.rf.ac57c9d544289134d19cd0b523cfe2ba__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-5-07-10-PM_jpeg.rf.ac57c9d544289134d19cd0b523cfe2ba__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-5-07-10-PM_jpeg.rf.ac57c9d544289134d19cd0b523cfe2ba__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-5-07-10-PM_jpeg.rf.ac57c9d544289134d19cd0b523cfe2ba__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 7.949965722480769,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0160738201973987
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-5-07-40-PM_jpeg.rf.683516a8e5e40e579310cb4dbc3c417d.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-5-07-40-PM_jpeg.rf.683516a8e5e40e579310cb4dbc3c417d__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-5-07-40-PM_jpeg.rf.683516a8e5e40e579310cb4dbc3c417d__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-5-07-40-PM_jpeg.rf.683516a8e5e40e579310cb4dbc3c417d__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-5-07-40-PM_jpeg.rf.683516a8e5e40e579310cb4dbc3c417d__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -5.881497058121635,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8592453503703817
+    },
+    {
+      "source_image": "WhatsApp-Image-2026-10-18-at-9-25-41-PM_jpeg.rf.73e103e1b69fcca8b65e19b829459e59.jpg",
+      "variants": {
+        "original": "WhatsApp-Image-2026-10-18-at-9-25-41-PM_jpeg.rf.73e103e1b69fcca8b65e19b829459e59__original.jpg",
+        "rotation": "WhatsApp-Image-2026-10-18-at-9-25-41-PM_jpeg.rf.73e103e1b69fcca8b65e19b829459e59__rotation.jpg",
+        "blur": "WhatsApp-Image-2026-10-18-at-9-25-41-PM_jpeg.rf.73e103e1b69fcca8b65e19b829459e59__blur.jpg",
+        "brightness": "WhatsApp-Image-2026-10-18-at-9-25-41-PM_jpeg.rf.73e103e1b69fcca8b65e19b829459e59__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -8.562459815414124,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.1060209219804498
+    },
+    {
+      "source_image": "frame_005_jpg.rf.a7683a38fbf7f1bd783bddea7ad97aa5.jpg",
+      "variants": {
+        "original": "frame_005_jpg.rf.a7683a38fbf7f1bd783bddea7ad97aa5__original.jpg",
+        "rotation": "frame_005_jpg.rf.a7683a38fbf7f1bd783bddea7ad97aa5__rotation.jpg",
+        "blur": "frame_005_jpg.rf.a7683a38fbf7f1bd783bddea7ad97aa5__blur.jpg",
+        "brightness": "frame_005_jpg.rf.a7683a38fbf7f1bd783bddea7ad97aa5__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -13.25091774932802,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9344151676065989
+    },
+    {
+      "source_image": "frame_008_jpg.rf.f0c0cc2f51744293c5e58c585a3ad0da.jpg",
+      "variants": {
+        "original": "frame_008_jpg.rf.f0c0cc2f51744293c5e58c585a3ad0da__original.jpg",
+        "rotation": "frame_008_jpg.rf.f0c0cc2f51744293c5e58c585a3ad0da__rotation.jpg",
+        "blur": "frame_008_jpg.rf.f0c0cc2f51744293c5e58c585a3ad0da__blur.jpg",
+        "brightness": "frame_008_jpg.rf.f0c0cc2f51744293c5e58c585a3ad0da__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 4.857495441806851,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.085169462731924
+    },
+    {
+      "source_image": "frame_009_jpg.rf.abc6ebcca924bced57bbb594f1bd429a.jpg",
+      "variants": {
+        "original": "frame_009_jpg.rf.abc6ebcca924bced57bbb594f1bd429a__original.jpg",
+        "rotation": "frame_009_jpg.rf.abc6ebcca924bced57bbb594f1bd429a__rotation.jpg",
+        "blur": "frame_009_jpg.rf.abc6ebcca924bced57bbb594f1bd429a__blur.jpg",
+        "brightness": "frame_009_jpg.rf.abc6ebcca924bced57bbb594f1bd429a__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9719160584320211
+    },
+    {
+      "source_image": "frame_014_jpg.rf.34d0ae021f5c4e4d17979900af22785a.jpg",
+      "variants": {
+        "original": "frame_014_jpg.rf.34d0ae021f5c4e4d17979900af22785a__original.jpg",
+        "rotation": "frame_014_jpg.rf.34d0ae021f5c4e4d17979900af22785a__rotation.jpg",
+        "blur": "frame_014_jpg.rf.34d0ae021f5c4e4d17979900af22785a__blur.jpg",
+        "brightness": "frame_014_jpg.rf.34d0ae021f5c4e4d17979900af22785a__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8568136219401581
+    },
+    {
+      "source_image": "frame_021_jpg.rf.94a7ceb9c9c16a343fc24f6286f906d7.jpg",
+      "variants": {
+        "original": "frame_021_jpg.rf.94a7ceb9c9c16a343fc24f6286f906d7__original.jpg",
+        "rotation": "frame_021_jpg.rf.94a7ceb9c9c16a343fc24f6286f906d7__rotation.jpg",
+        "blur": "frame_021_jpg.rf.94a7ceb9c9c16a343fc24f6286f906d7__blur.jpg",
+        "brightness": "frame_021_jpg.rf.94a7ceb9c9c16a343fc24f6286f906d7__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 6.670780517893508,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9885631690754162
+    },
+    {
+      "source_image": "frame_022_jpg.rf.358022bebc3c39933655cbd98363b51a.jpg",
+      "variants": {
+        "original": "frame_022_jpg.rf.358022bebc3c39933655cbd98363b51a__original.jpg",
+        "rotation": "frame_022_jpg.rf.358022bebc3c39933655cbd98363b51a__rotation.jpg",
+        "blur": "frame_022_jpg.rf.358022bebc3c39933655cbd98363b51a__blur.jpg",
+        "brightness": "frame_022_jpg.rf.358022bebc3c39933655cbd98363b51a__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 0.03134325310090702,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0588961125233207
+    },
+    {
+      "source_image": "frame_024_jpg.rf.6fe7118cf5cd6a14224c4454208b48f9.jpg",
+      "variants": {
+        "original": "frame_024_jpg.rf.6fe7118cf5cd6a14224c4454208b48f9__original.jpg",
+        "rotation": "frame_024_jpg.rf.6fe7118cf5cd6a14224c4454208b48f9__rotation.jpg",
+        "blur": "frame_024_jpg.rf.6fe7118cf5cd6a14224c4454208b48f9__blur.jpg",
+        "brightness": "frame_024_jpg.rf.6fe7118cf5cd6a14224c4454208b48f9__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -3.5693632171055256,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.940453626744363
+    },
+    {
+      "source_image": "frame_026_jpg.rf.8af311ce796f41345fe1457aa76c4ceb.jpg",
+      "variants": {
+        "original": "frame_026_jpg.rf.8af311ce796f41345fe1457aa76c4ceb__original.jpg",
+        "rotation": "frame_026_jpg.rf.8af311ce796f41345fe1457aa76c4ceb__rotation.jpg",
+        "blur": "frame_026_jpg.rf.8af311ce796f41345fe1457aa76c4ceb__blur.jpg",
+        "brightness": "frame_026_jpg.rf.8af311ce796f41345fe1457aa76c4ceb__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8762949757948303
+    },
+    {
+      "source_image": "frame_027_jpg.rf.1b8523b88f343d331482526c99911dc4.jpg",
+      "variants": {
+        "original": "frame_027_jpg.rf.1b8523b88f343d331482526c99911dc4__original.jpg",
+        "rotation": "frame_027_jpg.rf.1b8523b88f343d331482526c99911dc4__rotation.jpg",
+        "blur": "frame_027_jpg.rf.1b8523b88f343d331482526c99911dc4__blur.jpg",
+        "brightness": "frame_027_jpg.rf.1b8523b88f343d331482526c99911dc4__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 13.856929936485436,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.122574207212282
+    },
+    {
+      "source_image": "frame_032_jpg.rf.32b182b578ae977cb5853e511ef64a31.jpg",
+      "variants": {
+        "original": "frame_032_jpg.rf.32b182b578ae977cb5853e511ef64a31__original.jpg",
+        "rotation": "frame_032_jpg.rf.32b182b578ae977cb5853e511ef64a31__rotation.jpg",
+        "blur": "frame_032_jpg.rf.32b182b578ae977cb5853e511ef64a31__blur.jpg",
+        "brightness": "frame_032_jpg.rf.32b182b578ae977cb5853e511ef64a31__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.140752913204317
+    },
+    {
+      "source_image": "frame_035_jpg.rf.15266b1aa7e2b18cefceb05496da61bb.jpg",
+      "variants": {
+        "original": "frame_035_jpg.rf.15266b1aa7e2b18cefceb05496da61bb__original.jpg",
+        "rotation": "frame_035_jpg.rf.15266b1aa7e2b18cefceb05496da61bb__rotation.jpg",
+        "blur": "frame_035_jpg.rf.15266b1aa7e2b18cefceb05496da61bb__blur.jpg",
+        "brightness": "frame_035_jpg.rf.15266b1aa7e2b18cefceb05496da61bb__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0650670567476985
+    },
+    {
+      "source_image": "frame_036_jpg.rf.3824b1074f2455f1f79554ae38137df4.jpg",
+      "variants": {
+        "original": "frame_036_jpg.rf.3824b1074f2455f1f79554ae38137df4__original.jpg",
+        "rotation": "frame_036_jpg.rf.3824b1074f2455f1f79554ae38137df4__rotation.jpg",
+        "blur": "frame_036_jpg.rf.3824b1074f2455f1f79554ae38137df4__blur.jpg",
+        "brightness": "frame_036_jpg.rf.3824b1074f2455f1f79554ae38137df4__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -6.832753144645229,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.1207807189631525
+    },
+    {
+      "source_image": "frame_036_jpg.rf.c86a35f6e5523d818b8044b67bd8e7e2.jpg",
+      "variants": {
+        "original": "frame_036_jpg.rf.c86a35f6e5523d818b8044b67bd8e7e2__original.jpg",
+        "rotation": "frame_036_jpg.rf.c86a35f6e5523d818b8044b67bd8e7e2__rotation.jpg",
+        "blur": "frame_036_jpg.rf.c86a35f6e5523d818b8044b67bd8e7e2__blur.jpg",
+        "brightness": "frame_036_jpg.rf.c86a35f6e5523d818b8044b67bd8e7e2__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -8.929099056143091,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9417869872451957
+    },
+    {
+      "source_image": "frame_037_jpg.rf.1bb1ef1d099f0d418bd82da764964c64.jpg",
+      "variants": {
+        "original": "frame_037_jpg.rf.1bb1ef1d099f0d418bd82da764964c64__original.jpg",
+        "rotation": "frame_037_jpg.rf.1bb1ef1d099f0d418bd82da764964c64__rotation.jpg",
+        "blur": "frame_037_jpg.rf.1bb1ef1d099f0d418bd82da764964c64__blur.jpg",
+        "brightness": "frame_037_jpg.rf.1bb1ef1d099f0d418bd82da764964c64__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -9.696816511823048,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.077555858950563
+    },
+    {
+      "source_image": "frame_037_jpg.rf.db01bfd8529ab100287a941cc0d9ccb0.jpg",
+      "variants": {
+        "original": "frame_037_jpg.rf.db01bfd8529ab100287a941cc0d9ccb0__original.jpg",
+        "rotation": "frame_037_jpg.rf.db01bfd8529ab100287a941cc0d9ccb0__rotation.jpg",
+        "blur": "frame_037_jpg.rf.db01bfd8529ab100287a941cc0d9ccb0__blur.jpg",
+        "brightness": "frame_037_jpg.rf.db01bfd8529ab100287a941cc0d9ccb0__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9796279119325311
+    },
+    {
+      "source_image": "frame_038_jpg.rf.6570c7ebf2d60e98fe76ad518dce8997.jpg",
+      "variants": {
+        "original": "frame_038_jpg.rf.6570c7ebf2d60e98fe76ad518dce8997__original.jpg",
+        "rotation": "frame_038_jpg.rf.6570c7ebf2d60e98fe76ad518dce8997__rotation.jpg",
+        "blur": "frame_038_jpg.rf.6570c7ebf2d60e98fe76ad518dce8997__blur.jpg",
+        "brightness": "frame_038_jpg.rf.6570c7ebf2d60e98fe76ad518dce8997__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0449539804664458
+    },
+    {
+      "source_image": "frame_039_jpg.rf.ee895466b18d85cdf74d8307afb1ec8b.jpg",
+      "variants": {
+        "original": "frame_039_jpg.rf.ee895466b18d85cdf74d8307afb1ec8b__original.jpg",
+        "rotation": "frame_039_jpg.rf.ee895466b18d85cdf74d8307afb1ec8b__rotation.jpg",
+        "blur": "frame_039_jpg.rf.ee895466b18d85cdf74d8307afb1ec8b__blur.jpg",
+        "brightness": "frame_039_jpg.rf.ee895466b18d85cdf74d8307afb1ec8b__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -2.5257779348817113,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8624842521585677
+    },
+    {
+      "source_image": "frame_054_jpg.rf.e1b4d79976fdf39c05ccf0f382040afd.jpg",
+      "variants": {
+        "original": "frame_054_jpg.rf.e1b4d79976fdf39c05ccf0f382040afd__original.jpg",
+        "rotation": "frame_054_jpg.rf.e1b4d79976fdf39c05ccf0f382040afd__rotation.jpg",
+        "blur": "frame_054_jpg.rf.e1b4d79976fdf39c05ccf0f382040afd__blur.jpg",
+        "brightness": "frame_054_jpg.rf.e1b4d79976fdf39c05ccf0f382040afd__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -5.104163630016441,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8810208903167654
+    },
+    {
+      "source_image": "frame_055_jpg.rf.9a607af37fc08a7f5ab429b1dd05abc7.jpg",
+      "variants": {
+        "original": "frame_055_jpg.rf.9a607af37fc08a7f5ab429b1dd05abc7__original.jpg",
+        "rotation": "frame_055_jpg.rf.9a607af37fc08a7f5ab429b1dd05abc7__rotation.jpg",
+        "blur": "frame_055_jpg.rf.9a607af37fc08a7f5ab429b1dd05abc7__blur.jpg",
+        "brightness": "frame_055_jpg.rf.9a607af37fc08a7f5ab429b1dd05abc7__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -9.882210943893417,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.127536035513039
+    },
+    {
+      "source_image": "frame_057_jpg.rf.00be2c7bc8cbdb20045c06c382e9399a.jpg",
+      "variants": {
+        "original": "frame_057_jpg.rf.00be2c7bc8cbdb20045c06c382e9399a__original.jpg",
+        "rotation": "frame_057_jpg.rf.00be2c7bc8cbdb20045c06c382e9399a__rotation.jpg",
+        "blur": "frame_057_jpg.rf.00be2c7bc8cbdb20045c06c382e9399a__blur.jpg",
+        "brightness": "frame_057_jpg.rf.00be2c7bc8cbdb20045c06c382e9399a__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -4.5939058639548875,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8568411613089092
+    },
+    {
+      "source_image": "frame_065_jpg.rf.d1f652190ef0aa838127427d2f566041.jpg",
+      "variants": {
+        "original": "frame_065_jpg.rf.d1f652190ef0aa838127427d2f566041__original.jpg",
+        "rotation": "frame_065_jpg.rf.d1f652190ef0aa838127427d2f566041__rotation.jpg",
+        "blur": "frame_065_jpg.rf.d1f652190ef0aa838127427d2f566041__blur.jpg",
+        "brightness": "frame_065_jpg.rf.d1f652190ef0aa838127427d2f566041__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.99469103108287
+    },
+    {
+      "source_image": "frame_080_jpg.rf.b8fb6351b85de195aad5098103c6b0f3.jpg",
+      "variants": {
+        "original": "frame_080_jpg.rf.b8fb6351b85de195aad5098103c6b0f3__original.jpg",
+        "rotation": "frame_080_jpg.rf.b8fb6351b85de195aad5098103c6b0f3__rotation.jpg",
+        "blur": "frame_080_jpg.rf.b8fb6351b85de195aad5098103c6b0f3__blur.jpg",
+        "brightness": "frame_080_jpg.rf.b8fb6351b85de195aad5098103c6b0f3__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.995997499251448
+    },
+    {
+      "source_image": "frame_089_jpg.rf.cb6dfd77b1d7be4fde1e18e91c8f541f.jpg",
+      "variants": {
+        "original": "frame_089_jpg.rf.cb6dfd77b1d7be4fde1e18e91c8f541f__original.jpg",
+        "rotation": "frame_089_jpg.rf.cb6dfd77b1d7be4fde1e18e91c8f541f__rotation.jpg",
+        "blur": "frame_089_jpg.rf.cb6dfd77b1d7be4fde1e18e91c8f541f__blur.jpg",
+        "brightness": "frame_089_jpg.rf.cb6dfd77b1d7be4fde1e18e91c8f541f__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 13.134793649249485,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0215184157128225
+    },
+    {
+      "source_image": "frame_093_jpg.rf.8f663685a18da4ef06d16499388831ab.jpg",
+      "variants": {
+        "original": "frame_093_jpg.rf.8f663685a18da4ef06d16499388831ab__original.jpg",
+        "rotation": "frame_093_jpg.rf.8f663685a18da4ef06d16499388831ab__rotation.jpg",
+        "blur": "frame_093_jpg.rf.8f663685a18da4ef06d16499388831ab__blur.jpg",
+        "brightness": "frame_093_jpg.rf.8f663685a18da4ef06d16499388831ab__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -6.990730107243193,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0062017207414613
+    },
+    {
+      "source_image": "frame_107_jpg.rf.b68da3204752ddcfd72faec4cd275158.jpg",
+      "variants": {
+        "original": "frame_107_jpg.rf.b68da3204752ddcfd72faec4cd275158__original.jpg",
+        "rotation": "frame_107_jpg.rf.b68da3204752ddcfd72faec4cd275158__rotation.jpg",
+        "blur": "frame_107_jpg.rf.b68da3204752ddcfd72faec4cd275158__blur.jpg",
+        "brightness": "frame_107_jpg.rf.b68da3204752ddcfd72faec4cd275158__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -14.351637603590087,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0978875772583072
+    },
+    {
+      "source_image": "vid10_0060_jpg.rf.9c7b48fbd88a9ac657e23a81e48faca2.jpg",
+      "variants": {
+        "original": "vid10_0060_jpg.rf.9c7b48fbd88a9ac657e23a81e48faca2__original.jpg",
+        "rotation": "vid10_0060_jpg.rf.9c7b48fbd88a9ac657e23a81e48faca2__rotation.jpg",
+        "blur": "vid10_0060_jpg.rf.9c7b48fbd88a9ac657e23a81e48faca2__blur.jpg",
+        "brightness": "vid10_0060_jpg.rf.9c7b48fbd88a9ac657e23a81e48faca2__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0162108430617147
+    },
+    {
+      "source_image": "vid10_0062_jpg.rf.031cc7382647d37495f59d2d8299ceba.jpg",
+      "variants": {
+        "original": "vid10_0062_jpg.rf.031cc7382647d37495f59d2d8299ceba__original.jpg",
+        "rotation": "vid10_0062_jpg.rf.031cc7382647d37495f59d2d8299ceba__rotation.jpg",
+        "blur": "vid10_0062_jpg.rf.031cc7382647d37495f59d2d8299ceba__blur.jpg",
+        "brightness": "vid10_0062_jpg.rf.031cc7382647d37495f59d2d8299ceba__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 5.167202791194352,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9343701351517024
+    },
+    {
+      "source_image": "vid10_0074_jpg.rf.63984ef1ca7ffeb28c0269afaf9ae034.jpg",
+      "variants": {
+        "original": "vid10_0074_jpg.rf.63984ef1ca7ffeb28c0269afaf9ae034__original.jpg",
+        "rotation": "vid10_0074_jpg.rf.63984ef1ca7ffeb28c0269afaf9ae034__rotation.jpg",
+        "blur": "vid10_0074_jpg.rf.63984ef1ca7ffeb28c0269afaf9ae034__blur.jpg",
+        "brightness": "vid10_0074_jpg.rf.63984ef1ca7ffeb28c0269afaf9ae034__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.080594247575297
+    },
+    {
+      "source_image": "vid10_0075_jpg.rf.812b8d919f220ab5bbdc07477531ef22.jpg",
+      "variants": {
+        "original": "vid10_0075_jpg.rf.812b8d919f220ab5bbdc07477531ef22__original.jpg",
+        "rotation": "vid10_0075_jpg.rf.812b8d919f220ab5bbdc07477531ef22__rotation.jpg",
+        "blur": "vid10_0075_jpg.rf.812b8d919f220ab5bbdc07477531ef22__blur.jpg",
+        "brightness": "vid10_0075_jpg.rf.812b8d919f220ab5bbdc07477531ef22__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 12.480355354128239,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9190641972684642
+    },
+    {
+      "source_image": "vid10_0179_jpg.rf.0fdf5a25d68d726b9411e6c2d13a0b54.jpg",
+      "variants": {
+        "original": "vid10_0179_jpg.rf.0fdf5a25d68d726b9411e6c2d13a0b54__original.jpg",
+        "rotation": "vid10_0179_jpg.rf.0fdf5a25d68d726b9411e6c2d13a0b54__rotation.jpg",
+        "blur": "vid10_0179_jpg.rf.0fdf5a25d68d726b9411e6c2d13a0b54__blur.jpg",
+        "brightness": "vid10_0179_jpg.rf.0fdf5a25d68d726b9411e6c2d13a0b54__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 1.645574081744499,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.098936922939724
+    },
+    {
+      "source_image": "vid10_0192_jpg.rf.f9cde3b04ed686a6891399502af107a6.jpg",
+      "variants": {
+        "original": "vid10_0192_jpg.rf.f9cde3b04ed686a6891399502af107a6__original.jpg",
+        "rotation": "vid10_0192_jpg.rf.f9cde3b04ed686a6891399502af107a6__rotation.jpg",
+        "blur": "vid10_0192_jpg.rf.f9cde3b04ed686a6891399502af107a6__blur.jpg",
+        "brightness": "vid10_0192_jpg.rf.f9cde3b04ed686a6891399502af107a6__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9451416678468145
+    },
+    {
+      "source_image": "vid10_0193_jpg.rf.55c2284e50b4b2a8dc0cd63709180734.jpg",
+      "variants": {
+        "original": "vid10_0193_jpg.rf.55c2284e50b4b2a8dc0cd63709180734__original.jpg",
+        "rotation": "vid10_0193_jpg.rf.55c2284e50b4b2a8dc0cd63709180734__rotation.jpg",
+        "blur": "vid10_0193_jpg.rf.55c2284e50b4b2a8dc0cd63709180734__blur.jpg",
+        "brightness": "vid10_0193_jpg.rf.55c2284e50b4b2a8dc0cd63709180734__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0045171387695144
+    },
+    {
+      "source_image": "vid10_0194_jpg.rf.08477b5dcbe0482a5e17ddb757281095.jpg",
+      "variants": {
+        "original": "vid10_0194_jpg.rf.08477b5dcbe0482a5e17ddb757281095__original.jpg",
+        "rotation": "vid10_0194_jpg.rf.08477b5dcbe0482a5e17ddb757281095__rotation.jpg",
+        "blur": "vid10_0194_jpg.rf.08477b5dcbe0482a5e17ddb757281095__blur.jpg",
+        "brightness": "vid10_0194_jpg.rf.08477b5dcbe0482a5e17ddb757281095__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 13.081307101468902,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8993823452746054
+    },
+    {
+      "source_image": "vid10_0209_jpg.rf.c62e01b8ca2b737ede186fdabe75b0a7.jpg",
+      "variants": {
+        "original": "vid10_0209_jpg.rf.c62e01b8ca2b737ede186fdabe75b0a7__original.jpg",
+        "rotation": "vid10_0209_jpg.rf.c62e01b8ca2b737ede186fdabe75b0a7__rotation.jpg",
+        "blur": "vid10_0209_jpg.rf.c62e01b8ca2b737ede186fdabe75b0a7__blur.jpg",
+        "brightness": "vid10_0209_jpg.rf.c62e01b8ca2b737ede186fdabe75b0a7__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -1.9470881999088618,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.117503179876474
+    },
+    {
+      "source_image": "vid10_0211_jpg.rf.9fb939e67d9d07997a14be4763972a2e.jpg",
+      "variants": {
+        "original": "vid10_0211_jpg.rf.9fb939e67d9d07997a14be4763972a2e__original.jpg",
+        "rotation": "vid10_0211_jpg.rf.9fb939e67d9d07997a14be4763972a2e__rotation.jpg",
+        "blur": "vid10_0211_jpg.rf.9fb939e67d9d07997a14be4763972a2e__blur.jpg",
+        "brightness": "vid10_0211_jpg.rf.9fb939e67d9d07997a14be4763972a2e__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.1172377472635575
+    },
+    {
+      "source_image": "vid11_0049_jpg.rf.2f45ca440b4a99f0b9b50ba89fd0a34d.jpg",
+      "variants": {
+        "original": "vid11_0049_jpg.rf.2f45ca440b4a99f0b9b50ba89fd0a34d__original.jpg",
+        "rotation": "vid11_0049_jpg.rf.2f45ca440b4a99f0b9b50ba89fd0a34d__rotation.jpg",
+        "blur": "vid11_0049_jpg.rf.2f45ca440b4a99f0b9b50ba89fd0a34d__blur.jpg",
+        "brightness": "vid11_0049_jpg.rf.2f45ca440b4a99f0b9b50ba89fd0a34d__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9447787155492379
+    },
+    {
+      "source_image": "vid11_0051_jpg.rf.5c0c595bd3a13089a378e3ab5d82cdc5.jpg",
+      "variants": {
+        "original": "vid11_0051_jpg.rf.5c0c595bd3a13089a378e3ab5d82cdc5__original.jpg",
+        "rotation": "vid11_0051_jpg.rf.5c0c595bd3a13089a378e3ab5d82cdc5__rotation.jpg",
+        "blur": "vid11_0051_jpg.rf.5c0c595bd3a13089a378e3ab5d82cdc5__blur.jpg",
+        "brightness": "vid11_0051_jpg.rf.5c0c595bd3a13089a378e3ab5d82cdc5__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0484983789503284
+    },
+    {
+      "source_image": "vid11_0062_jpg.rf.07b8738dd6188f9b78b4fa4f6e4f786f.jpg",
+      "variants": {
+        "original": "vid11_0062_jpg.rf.07b8738dd6188f9b78b4fa4f6e4f786f__original.jpg",
+        "rotation": "vid11_0062_jpg.rf.07b8738dd6188f9b78b4fa4f6e4f786f__rotation.jpg",
+        "blur": "vid11_0062_jpg.rf.07b8738dd6188f9b78b4fa4f6e4f786f__blur.jpg",
+        "brightness": "vid11_0062_jpg.rf.07b8738dd6188f9b78b4fa4f6e4f786f__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -12.165999958154542,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9287381547768594
+    },
+    {
+      "source_image": "vid11_0063_jpg.rf.4edc9a1a7f3f7cc0e2ba6ae7e52e049e.jpg",
+      "variants": {
+        "original": "vid11_0063_jpg.rf.4edc9a1a7f3f7cc0e2ba6ae7e52e049e__original.jpg",
+        "rotation": "vid11_0063_jpg.rf.4edc9a1a7f3f7cc0e2ba6ae7e52e049e__rotation.jpg",
+        "blur": "vid11_0063_jpg.rf.4edc9a1a7f3f7cc0e2ba6ae7e52e049e__blur.jpg",
+        "brightness": "vid11_0063_jpg.rf.4edc9a1a7f3f7cc0e2ba6ae7e52e049e__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9222911725017053
+    },
+    {
+      "source_image": "vid11_0064_jpg.rf.858a138fa3f4e0cf7d05860162b9f5e3.jpg",
+      "variants": {
+        "original": "vid11_0064_jpg.rf.858a138fa3f4e0cf7d05860162b9f5e3__original.jpg",
+        "rotation": "vid11_0064_jpg.rf.858a138fa3f4e0cf7d05860162b9f5e3__rotation.jpg",
+        "blur": "vid11_0064_jpg.rf.858a138fa3f4e0cf7d05860162b9f5e3__blur.jpg",
+        "brightness": "vid11_0064_jpg.rf.858a138fa3f4e0cf7d05860162b9f5e3__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 9.933380163747184,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9037804924473217
+    },
+    {
+      "source_image": "vid11_0166_jpg.rf.8270d8a0f9992f2409404b81ae562ee4.jpg",
+      "variants": {
+        "original": "vid11_0166_jpg.rf.8270d8a0f9992f2409404b81ae562ee4__original.jpg",
+        "rotation": "vid11_0166_jpg.rf.8270d8a0f9992f2409404b81ae562ee4__rotation.jpg",
+        "blur": "vid11_0166_jpg.rf.8270d8a0f9992f2409404b81ae562ee4__blur.jpg",
+        "brightness": "vid11_0166_jpg.rf.8270d8a0f9992f2409404b81ae562ee4__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 11.236861225123935,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.908930399714372
+    },
+    {
+      "source_image": "vid11_0178_jpg.rf.4d8a071114bc4993480d88fcc76f5a0c.jpg",
+      "variants": {
+        "original": "vid11_0178_jpg.rf.4d8a071114bc4993480d88fcc76f5a0c__original.jpg",
+        "rotation": "vid11_0178_jpg.rf.4d8a071114bc4993480d88fcc76f5a0c__rotation.jpg",
+        "blur": "vid11_0178_jpg.rf.4d8a071114bc4993480d88fcc76f5a0c__blur.jpg",
+        "brightness": "vid11_0178_jpg.rf.4d8a071114bc4993480d88fcc76f5a0c__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 8.322145147235325,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0002223558607026
+    },
+    {
+      "source_image": "vid11_0179_jpg.rf.27c49da6790a5919da4ab3a6ad7553d0.jpg",
+      "variants": {
+        "original": "vid11_0179_jpg.rf.27c49da6790a5919da4ab3a6ad7553d0__original.jpg",
+        "rotation": "vid11_0179_jpg.rf.27c49da6790a5919da4ab3a6ad7553d0__rotation.jpg",
+        "blur": "vid11_0179_jpg.rf.27c49da6790a5919da4ab3a6ad7553d0__blur.jpg",
+        "brightness": "vid11_0179_jpg.rf.27c49da6790a5919da4ab3a6ad7553d0__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -14.581911368753953,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9188968089996565
+    },
+    {
+      "source_image": "vid11_0180_jpg.rf.aa2e06365c90fcca94673f649caebb7c.jpg",
+      "variants": {
+        "original": "vid11_0180_jpg.rf.aa2e06365c90fcca94673f649caebb7c__original.jpg",
+        "rotation": "vid11_0180_jpg.rf.aa2e06365c90fcca94673f649caebb7c__rotation.jpg",
+        "blur": "vid11_0180_jpg.rf.aa2e06365c90fcca94673f649caebb7c__blur.jpg",
+        "brightness": "vid11_0180_jpg.rf.aa2e06365c90fcca94673f649caebb7c__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 5.329760208385725,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.00189897948619
+    },
+    {
+      "source_image": "vid11_0181_jpg.rf.6c80f791554b73466217c3ca04674c46.jpg",
+      "variants": {
+        "original": "vid11_0181_jpg.rf.6c80f791554b73466217c3ca04674c46__original.jpg",
+        "rotation": "vid11_0181_jpg.rf.6c80f791554b73466217c3ca04674c46__rotation.jpg",
+        "blur": "vid11_0181_jpg.rf.6c80f791554b73466217c3ca04674c46__blur.jpg",
+        "brightness": "vid11_0181_jpg.rf.6c80f791554b73466217c3ca04674c46__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0243349827662707
+    },
+    {
+      "source_image": "vid11_0194_jpg.rf.67ce9ac0277293d06733838debe737c2.jpg",
+      "variants": {
+        "original": "vid11_0194_jpg.rf.67ce9ac0277293d06733838debe737c2__original.jpg",
+        "rotation": "vid11_0194_jpg.rf.67ce9ac0277293d06733838debe737c2__rotation.jpg",
+        "blur": "vid11_0194_jpg.rf.67ce9ac0277293d06733838debe737c2__blur.jpg",
+        "brightness": "vid11_0194_jpg.rf.67ce9ac0277293d06733838debe737c2__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 9.123735785467883,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0716952011746625
+    },
+    {
+      "source_image": "vid11_0195_jpg.rf.1ed2aa815f1682ef1c87c5bcbef45829.jpg",
+      "variants": {
+        "original": "vid11_0195_jpg.rf.1ed2aa815f1682ef1c87c5bcbef45829__original.jpg",
+        "rotation": "vid11_0195_jpg.rf.1ed2aa815f1682ef1c87c5bcbef45829__rotation.jpg",
+        "blur": "vid11_0195_jpg.rf.1ed2aa815f1682ef1c87c5bcbef45829__blur.jpg",
+        "brightness": "vid11_0195_jpg.rf.1ed2aa815f1682ef1c87c5bcbef45829__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -11.287385890489663,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.1282687653019523
+    },
+    {
+      "source_image": "vid7_0074_jpg.rf.06156285e47b7d87ce86eb12ad4a8dc2.jpg",
+      "variants": {
+        "original": "vid7_0074_jpg.rf.06156285e47b7d87ce86eb12ad4a8dc2__original.jpg",
+        "rotation": "vid7_0074_jpg.rf.06156285e47b7d87ce86eb12ad4a8dc2__rotation.jpg",
+        "blur": "vid7_0074_jpg.rf.06156285e47b7d87ce86eb12ad4a8dc2__blur.jpg",
+        "brightness": "vid7_0074_jpg.rf.06156285e47b7d87ce86eb12ad4a8dc2__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -5.971539246571808,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0488592638290746
+    },
+    {
+      "source_image": "vid7_0075_jpg.rf.cb3ad7cbb44d0a78dd08e581cf851ec8.jpg",
+      "variants": {
+        "original": "vid7_0075_jpg.rf.cb3ad7cbb44d0a78dd08e581cf851ec8__original.jpg",
+        "rotation": "vid7_0075_jpg.rf.cb3ad7cbb44d0a78dd08e581cf851ec8__rotation.jpg",
+        "blur": "vid7_0075_jpg.rf.cb3ad7cbb44d0a78dd08e581cf851ec8__blur.jpg",
+        "brightness": "vid7_0075_jpg.rf.cb3ad7cbb44d0a78dd08e581cf851ec8__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9359338680646164
+    },
+    {
+      "source_image": "vid7_0154_jpg.rf.b9fed7e9dc6006451367a8c30e60050b.jpg",
+      "variants": {
+        "original": "vid7_0154_jpg.rf.b9fed7e9dc6006451367a8c30e60050b__original.jpg",
+        "rotation": "vid7_0154_jpg.rf.b9fed7e9dc6006451367a8c30e60050b__rotation.jpg",
+        "blur": "vid7_0154_jpg.rf.b9fed7e9dc6006451367a8c30e60050b__blur.jpg",
+        "brightness": "vid7_0154_jpg.rf.b9fed7e9dc6006451367a8c30e60050b__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0165594126980473
+    },
+    {
+      "source_image": "vid7_0155_jpg.rf.074c92b9a700d7c535315e59213de607.jpg",
+      "variants": {
+        "original": "vid7_0155_jpg.rf.074c92b9a700d7c535315e59213de607__original.jpg",
+        "rotation": "vid7_0155_jpg.rf.074c92b9a700d7c535315e59213de607__rotation.jpg",
+        "blur": "vid7_0155_jpg.rf.074c92b9a700d7c535315e59213de607__blur.jpg",
+        "brightness": "vid7_0155_jpg.rf.074c92b9a700d7c535315e59213de607__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8817692211252259
+    },
+    {
+      "source_image": "vid7_0156_jpg.rf.babd19aaf20af46a5f89b589619ba121.jpg",
+      "variants": {
+        "original": "vid7_0156_jpg.rf.babd19aaf20af46a5f89b589619ba121__original.jpg",
+        "rotation": "vid7_0156_jpg.rf.babd19aaf20af46a5f89b589619ba121__rotation.jpg",
+        "blur": "vid7_0156_jpg.rf.babd19aaf20af46a5f89b589619ba121__blur.jpg",
+        "brightness": "vid7_0156_jpg.rf.babd19aaf20af46a5f89b589619ba121__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -2.4265704205108847,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.028812765970312
+    },
+    {
+      "source_image": "vid7_0157_jpg.rf.4483f9e73ccd24373c853d382e5f32c5.jpg",
+      "variants": {
+        "original": "vid7_0157_jpg.rf.4483f9e73ccd24373c853d382e5f32c5__original.jpg",
+        "rotation": "vid7_0157_jpg.rf.4483f9e73ccd24373c853d382e5f32c5__rotation.jpg",
+        "blur": "vid7_0157_jpg.rf.4483f9e73ccd24373c853d382e5f32c5__blur.jpg",
+        "brightness": "vid7_0157_jpg.rf.4483f9e73ccd24373c853d382e5f32c5__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0913082746838911
+    },
+    {
+      "source_image": "vid8_0003_jpg.rf.5185b987af02828013ff87e3e4f8fb2c.jpg",
+      "variants": {
+        "original": "vid8_0003_jpg.rf.5185b987af02828013ff87e3e4f8fb2c__original.jpg",
+        "rotation": "vid8_0003_jpg.rf.5185b987af02828013ff87e3e4f8fb2c__rotation.jpg",
+        "blur": "vid8_0003_jpg.rf.5185b987af02828013ff87e3e4f8fb2c__blur.jpg",
+        "brightness": "vid8_0003_jpg.rf.5185b987af02828013ff87e3e4f8fb2c__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 8.542903477565623,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8827431990297204
+    },
+    {
+      "source_image": "vid8_0004_jpg.rf.0ef4dfbf8779863958293126299df2fb.jpg",
+      "variants": {
+        "original": "vid8_0004_jpg.rf.0ef4dfbf8779863958293126299df2fb__original.jpg",
+        "rotation": "vid8_0004_jpg.rf.0ef4dfbf8779863958293126299df2fb__rotation.jpg",
+        "blur": "vid8_0004_jpg.rf.0ef4dfbf8779863958293126299df2fb__blur.jpg",
+        "brightness": "vid8_0004_jpg.rf.0ef4dfbf8779863958293126299df2fb__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0890451264975485
+    },
+    {
+      "source_image": "vid8_0005_jpg.rf.0e7246654ef72069ad78b13cef3effdc.jpg",
+      "variants": {
+        "original": "vid8_0005_jpg.rf.0e7246654ef72069ad78b13cef3effdc__original.jpg",
+        "rotation": "vid8_0005_jpg.rf.0e7246654ef72069ad78b13cef3effdc__rotation.jpg",
+        "blur": "vid8_0005_jpg.rf.0e7246654ef72069ad78b13cef3effdc__blur.jpg",
+        "brightness": "vid8_0005_jpg.rf.0e7246654ef72069ad78b13cef3effdc__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 0.9230877179716046,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.1103216861328034
+    },
+    {
+      "source_image": "vid8_0006_jpg.rf.f21c433f835f552002598e102e96e6ff.jpg",
+      "variants": {
+        "original": "vid8_0006_jpg.rf.f21c433f835f552002598e102e96e6ff__original.jpg",
+        "rotation": "vid8_0006_jpg.rf.f21c433f835f552002598e102e96e6ff__rotation.jpg",
+        "blur": "vid8_0006_jpg.rf.f21c433f835f552002598e102e96e6ff__blur.jpg",
+        "brightness": "vid8_0006_jpg.rf.f21c433f835f552002598e102e96e6ff__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.973771470782104
+    },
+    {
+      "source_image": "vid8_0007_jpg.rf.a1103b44f5076886302d26b4f4b22b30.jpg",
+      "variants": {
+        "original": "vid8_0007_jpg.rf.a1103b44f5076886302d26b4f4b22b30__original.jpg",
+        "rotation": "vid8_0007_jpg.rf.a1103b44f5076886302d26b4f4b22b30__rotation.jpg",
+        "blur": "vid8_0007_jpg.rf.a1103b44f5076886302d26b4f4b22b30__blur.jpg",
+        "brightness": "vid8_0007_jpg.rf.a1103b44f5076886302d26b4f4b22b30__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -2.2235374087947033,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.1102471895256973
+    },
+    {
+      "source_image": "vid8_0014_jpg.rf.0a0e449f60fc58815de77e31fce57f7a.jpg",
+      "variants": {
+        "original": "vid8_0014_jpg.rf.0a0e449f60fc58815de77e31fce57f7a__original.jpg",
+        "rotation": "vid8_0014_jpg.rf.0a0e449f60fc58815de77e31fce57f7a__rotation.jpg",
+        "blur": "vid8_0014_jpg.rf.0a0e449f60fc58815de77e31fce57f7a__blur.jpg",
+        "brightness": "vid8_0014_jpg.rf.0a0e449f60fc58815de77e31fce57f7a__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -7.564813111459257,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9209987088992743
+    },
+    {
+      "source_image": "vid8_0024_jpg.rf.8b3889812b1f2e8551497ee3a77e6831.jpg",
+      "variants": {
+        "original": "vid8_0024_jpg.rf.8b3889812b1f2e8551497ee3a77e6831__original.jpg",
+        "rotation": "vid8_0024_jpg.rf.8b3889812b1f2e8551497ee3a77e6831__rotation.jpg",
+        "blur": "vid8_0024_jpg.rf.8b3889812b1f2e8551497ee3a77e6831__blur.jpg",
+        "brightness": "vid8_0024_jpg.rf.8b3889812b1f2e8551497ee3a77e6831__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8815834239562375
+    },
+    {
+      "source_image": "vid8_0025_jpg.rf.7ee8b9e6607cf4436a8c3703ac6eb95d.jpg",
+      "variants": {
+        "original": "vid8_0025_jpg.rf.7ee8b9e6607cf4436a8c3703ac6eb95d__original.jpg",
+        "rotation": "vid8_0025_jpg.rf.7ee8b9e6607cf4436a8c3703ac6eb95d__rotation.jpg",
+        "blur": "vid8_0025_jpg.rf.7ee8b9e6607cf4436a8c3703ac6eb95d__blur.jpg",
+        "brightness": "vid8_0025_jpg.rf.7ee8b9e6607cf4436a8c3703ac6eb95d__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 2.833009912693555,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8938519732578094
+    },
+    {
+      "source_image": "vid8_0026_jpg.rf.76b5e30c96511216ffe5f8138bcb2c6c.jpg",
+      "variants": {
+        "original": "vid8_0026_jpg.rf.76b5e30c96511216ffe5f8138bcb2c6c__original.jpg",
+        "rotation": "vid8_0026_jpg.rf.76b5e30c96511216ffe5f8138bcb2c6c__rotation.jpg",
+        "blur": "vid8_0026_jpg.rf.76b5e30c96511216ffe5f8138bcb2c6c__blur.jpg",
+        "brightness": "vid8_0026_jpg.rf.76b5e30c96511216ffe5f8138bcb2c6c__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8931615798913428
+    },
+    {
+      "source_image": "vid8_0027_jpg.rf.e6496ec8b752ecaca4356f3c013d7983.jpg",
+      "variants": {
+        "original": "vid8_0027_jpg.rf.e6496ec8b752ecaca4356f3c013d7983__original.jpg",
+        "rotation": "vid8_0027_jpg.rf.e6496ec8b752ecaca4356f3c013d7983__rotation.jpg",
+        "blur": "vid8_0027_jpg.rf.e6496ec8b752ecaca4356f3c013d7983__blur.jpg",
+        "brightness": "vid8_0027_jpg.rf.e6496ec8b752ecaca4356f3c013d7983__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8996595168205834
+    },
+    {
+      "source_image": "vid8_0031_jpg.rf.de7a6e7e3a3c0e1bbfa67805a314d87d.jpg",
+      "variants": {
+        "original": "vid8_0031_jpg.rf.de7a6e7e3a3c0e1bbfa67805a314d87d__original.jpg",
+        "rotation": "vid8_0031_jpg.rf.de7a6e7e3a3c0e1bbfa67805a314d87d__rotation.jpg",
+        "blur": "vid8_0031_jpg.rf.de7a6e7e3a3c0e1bbfa67805a314d87d__blur.jpg",
+        "brightness": "vid8_0031_jpg.rf.de7a6e7e3a3c0e1bbfa67805a314d87d__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -10.391598144238241,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.856344404900932
+    },
+    {
+      "source_image": "vid8_0033_jpg.rf.eb0d354fbe0dd9dd91062932b585b1dc.jpg",
+      "variants": {
+        "original": "vid8_0033_jpg.rf.eb0d354fbe0dd9dd91062932b585b1dc__original.jpg",
+        "rotation": "vid8_0033_jpg.rf.eb0d354fbe0dd9dd91062932b585b1dc__rotation.jpg",
+        "blur": "vid8_0033_jpg.rf.eb0d354fbe0dd9dd91062932b585b1dc__blur.jpg",
+        "brightness": "vid8_0033_jpg.rf.eb0d354fbe0dd9dd91062932b585b1dc__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -9.76075587192442,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8660145797881525
+    },
+    {
+      "source_image": "vid8_0035_jpg.rf.d61dbc0fc3bce4be02021fc447264031.jpg",
+      "variants": {
+        "original": "vid8_0035_jpg.rf.d61dbc0fc3bce4be02021fc447264031__original.jpg",
+        "rotation": "vid8_0035_jpg.rf.d61dbc0fc3bce4be02021fc447264031__rotation.jpg",
+        "blur": "vid8_0035_jpg.rf.d61dbc0fc3bce4be02021fc447264031__blur.jpg",
+        "brightness": "vid8_0035_jpg.rf.d61dbc0fc3bce4be02021fc447264031__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 5.42143580398519,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9453973290856148
+    },
+    {
+      "source_image": "vid8_0036_jpg.rf.bcda53c1f310582ba3242e08108767cc.jpg",
+      "variants": {
+        "original": "vid8_0036_jpg.rf.bcda53c1f310582ba3242e08108767cc__original.jpg",
+        "rotation": "vid8_0036_jpg.rf.bcda53c1f310582ba3242e08108767cc__rotation.jpg",
+        "blur": "vid8_0036_jpg.rf.bcda53c1f310582ba3242e08108767cc__blur.jpg",
+        "brightness": "vid8_0036_jpg.rf.bcda53c1f310582ba3242e08108767cc__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 11.250148267038256,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.1053394880466616
+    },
+    {
+      "source_image": "vid8_0037_jpg.rf.6a3d279e77adeb22aeb0e445d6b232b6.jpg",
+      "variants": {
+        "original": "vid8_0037_jpg.rf.6a3d279e77adeb22aeb0e445d6b232b6__original.jpg",
+        "rotation": "vid8_0037_jpg.rf.6a3d279e77adeb22aeb0e445d6b232b6__rotation.jpg",
+        "blur": "vid8_0037_jpg.rf.6a3d279e77adeb22aeb0e445d6b232b6__blur.jpg",
+        "brightness": "vid8_0037_jpg.rf.6a3d279e77adeb22aeb0e445d6b232b6__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -9.555047712104278,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9248162727496635
+    },
+    {
+      "source_image": "vid8_0038_jpg.rf.7fdea9969372721ad9f75c64ba6a31c9.jpg",
+      "variants": {
+        "original": "vid8_0038_jpg.rf.7fdea9969372721ad9f75c64ba6a31c9__original.jpg",
+        "rotation": "vid8_0038_jpg.rf.7fdea9969372721ad9f75c64ba6a31c9__rotation.jpg",
+        "blur": "vid8_0038_jpg.rf.7fdea9969372721ad9f75c64ba6a31c9__blur.jpg",
+        "brightness": "vid8_0038_jpg.rf.7fdea9969372721ad9f75c64ba6a31c9__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -2.512127228904232,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8647762359782781
+    },
+    {
+      "source_image": "vid8_0040_jpg.rf.cc6e4efe33785f4c34108fdd1fc2ba0e.jpg",
+      "variants": {
+        "original": "vid8_0040_jpg.rf.cc6e4efe33785f4c34108fdd1fc2ba0e__original.jpg",
+        "rotation": "vid8_0040_jpg.rf.cc6e4efe33785f4c34108fdd1fc2ba0e__rotation.jpg",
+        "blur": "vid8_0040_jpg.rf.cc6e4efe33785f4c34108fdd1fc2ba0e__blur.jpg",
+        "brightness": "vid8_0040_jpg.rf.cc6e4efe33785f4c34108fdd1fc2ba0e__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 0.7125884615291174,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.1000375661365678
+    },
+    {
+      "source_image": "vid8_0054_jpg.rf.189c5f590b290553a94a70e07e4c4f66.jpg",
+      "variants": {
+        "original": "vid8_0054_jpg.rf.189c5f590b290553a94a70e07e4c4f66__original.jpg",
+        "rotation": "vid8_0054_jpg.rf.189c5f590b290553a94a70e07e4c4f66__rotation.jpg",
+        "blur": "vid8_0054_jpg.rf.189c5f590b290553a94a70e07e4c4f66__blur.jpg",
+        "brightness": "vid8_0054_jpg.rf.189c5f590b290553a94a70e07e4c4f66__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 12.745256070541863,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8797339424739626
+    },
+    {
+      "source_image": "vid8_0055_jpg.rf.b7722a1ebd54b3013ee88e08cb1d836b.jpg",
+      "variants": {
+        "original": "vid8_0055_jpg.rf.b7722a1ebd54b3013ee88e08cb1d836b__original.jpg",
+        "rotation": "vid8_0055_jpg.rf.b7722a1ebd54b3013ee88e08cb1d836b__rotation.jpg",
+        "blur": "vid8_0055_jpg.rf.b7722a1ebd54b3013ee88e08cb1d836b__blur.jpg",
+        "brightness": "vid8_0055_jpg.rf.b7722a1ebd54b3013ee88e08cb1d836b__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.1438712041759778
+    },
+    {
+      "source_image": "vid8_0059_jpg.rf.74d011cbcd4a7aa8c1b61d3be315c528.jpg",
+      "variants": {
+        "original": "vid8_0059_jpg.rf.74d011cbcd4a7aa8c1b61d3be315c528__original.jpg",
+        "rotation": "vid8_0059_jpg.rf.74d011cbcd4a7aa8c1b61d3be315c528__rotation.jpg",
+        "blur": "vid8_0059_jpg.rf.74d011cbcd4a7aa8c1b61d3be315c528__blur.jpg",
+        "brightness": "vid8_0059_jpg.rf.74d011cbcd4a7aa8c1b61d3be315c528__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0838432622313987
+    },
+    {
+      "source_image": "vid8_0062_jpg.rf.fc1a93c34fa5c76ff15d835f97d2a0f0.jpg",
+      "variants": {
+        "original": "vid8_0062_jpg.rf.fc1a93c34fa5c76ff15d835f97d2a0f0__original.jpg",
+        "rotation": "vid8_0062_jpg.rf.fc1a93c34fa5c76ff15d835f97d2a0f0__rotation.jpg",
+        "blur": "vid8_0062_jpg.rf.fc1a93c34fa5c76ff15d835f97d2a0f0__blur.jpg",
+        "brightness": "vid8_0062_jpg.rf.fc1a93c34fa5c76ff15d835f97d2a0f0__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8903656625239441
+    },
+    {
+      "source_image": "vid8_0063_jpg.rf.b91a4cb136e395e48e3ede305650e31c.jpg",
+      "variants": {
+        "original": "vid8_0063_jpg.rf.b91a4cb136e395e48e3ede305650e31c__original.jpg",
+        "rotation": "vid8_0063_jpg.rf.b91a4cb136e395e48e3ede305650e31c__rotation.jpg",
+        "blur": "vid8_0063_jpg.rf.b91a4cb136e395e48e3ede305650e31c__blur.jpg",
+        "brightness": "vid8_0063_jpg.rf.b91a4cb136e395e48e3ede305650e31c__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 0.4266861057124345,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.1072716432367673
+    },
+    {
+      "source_image": "vid8_0071_jpg.rf.6921ad937dac3c2afa7802cbc7320016.jpg",
+      "variants": {
+        "original": "vid8_0071_jpg.rf.6921ad937dac3c2afa7802cbc7320016__original.jpg",
+        "rotation": "vid8_0071_jpg.rf.6921ad937dac3c2afa7802cbc7320016__rotation.jpg",
+        "blur": "vid8_0071_jpg.rf.6921ad937dac3c2afa7802cbc7320016__blur.jpg",
+        "brightness": "vid8_0071_jpg.rf.6921ad937dac3c2afa7802cbc7320016__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -3.4473151169893956,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9299389952502538
+    },
+    {
+      "source_image": "vid8_0076_jpg.rf.e600265c0327404b52f3a9337956170d.jpg",
+      "variants": {
+        "original": "vid8_0076_jpg.rf.e600265c0327404b52f3a9337956170d__original.jpg",
+        "rotation": "vid8_0076_jpg.rf.e600265c0327404b52f3a9337956170d__rotation.jpg",
+        "blur": "vid8_0076_jpg.rf.e600265c0327404b52f3a9337956170d__blur.jpg",
+        "brightness": "vid8_0076_jpg.rf.e600265c0327404b52f3a9337956170d__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -0.6636817792876251,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9750668105784654
+    },
+    {
+      "source_image": "vid8_0077_jpg.rf.0e47c0d9f7aa145e1973342f19a1d439.jpg",
+      "variants": {
+        "original": "vid8_0077_jpg.rf.0e47c0d9f7aa145e1973342f19a1d439__original.jpg",
+        "rotation": "vid8_0077_jpg.rf.0e47c0d9f7aa145e1973342f19a1d439__rotation.jpg",
+        "blur": "vid8_0077_jpg.rf.0e47c0d9f7aa145e1973342f19a1d439__blur.jpg",
+        "brightness": "vid8_0077_jpg.rf.0e47c0d9f7aa145e1973342f19a1d439__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -3.97464569654616,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9482486693237636
+    },
+    {
+      "source_image": "vid8_0078_jpg.rf.c4917ca90d11e683f5b8a5e4a0e834ca.jpg",
+      "variants": {
+        "original": "vid8_0078_jpg.rf.c4917ca90d11e683f5b8a5e4a0e834ca__original.jpg",
+        "rotation": "vid8_0078_jpg.rf.c4917ca90d11e683f5b8a5e4a0e834ca__rotation.jpg",
+        "blur": "vid8_0078_jpg.rf.c4917ca90d11e683f5b8a5e4a0e834ca__blur.jpg",
+        "brightness": "vid8_0078_jpg.rf.c4917ca90d11e683f5b8a5e4a0e834ca__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 5.572300363678362,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9390629423713855
+    },
+    {
+      "source_image": "vid8_0079_jpg.rf.34ecbd2e7449b1b474c1374da4f71558.jpg",
+      "variants": {
+        "original": "vid8_0079_jpg.rf.34ecbd2e7449b1b474c1374da4f71558__original.jpg",
+        "rotation": "vid8_0079_jpg.rf.34ecbd2e7449b1b474c1374da4f71558__rotation.jpg",
+        "blur": "vid8_0079_jpg.rf.34ecbd2e7449b1b474c1374da4f71558__blur.jpg",
+        "brightness": "vid8_0079_jpg.rf.34ecbd2e7449b1b474c1374da4f71558__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9942731284900235
+    },
+    {
+      "source_image": "vid8_0080_jpg.rf.81cf1b4399a8cf82133acb36bd8b716b.jpg",
+      "variants": {
+        "original": "vid8_0080_jpg.rf.81cf1b4399a8cf82133acb36bd8b716b__original.jpg",
+        "rotation": "vid8_0080_jpg.rf.81cf1b4399a8cf82133acb36bd8b716b__rotation.jpg",
+        "blur": "vid8_0080_jpg.rf.81cf1b4399a8cf82133acb36bd8b716b__blur.jpg",
+        "brightness": "vid8_0080_jpg.rf.81cf1b4399a8cf82133acb36bd8b716b__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 1.0630436949000952,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.1045681466320874
+    },
+    {
+      "source_image": "vid8_0131_jpg.rf.22b2e1f8eb623c00bce4ab048a3af19c.jpg",
+      "variants": {
+        "original": "vid8_0131_jpg.rf.22b2e1f8eb623c00bce4ab048a3af19c__original.jpg",
+        "rotation": "vid8_0131_jpg.rf.22b2e1f8eb623c00bce4ab048a3af19c__rotation.jpg",
+        "blur": "vid8_0131_jpg.rf.22b2e1f8eb623c00bce4ab048a3af19c__blur.jpg",
+        "brightness": "vid8_0131_jpg.rf.22b2e1f8eb623c00bce4ab048a3af19c__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.009816682819722
+    },
+    {
+      "source_image": "vid8_0132_jpg.rf.b78a80e6c1e888cf7b9e573a581b922a.jpg",
+      "variants": {
+        "original": "vid8_0132_jpg.rf.b78a80e6c1e888cf7b9e573a581b922a__original.jpg",
+        "rotation": "vid8_0132_jpg.rf.b78a80e6c1e888cf7b9e573a581b922a__rotation.jpg",
+        "blur": "vid8_0132_jpg.rf.b78a80e6c1e888cf7b9e573a581b922a__blur.jpg",
+        "brightness": "vid8_0132_jpg.rf.b78a80e6c1e888cf7b9e573a581b922a__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9364466842547384
+    },
+    {
+      "source_image": "vid8_0133_jpg.rf.f33e5bd26a4bc08db0792146b261c8a7.jpg",
+      "variants": {
+        "original": "vid8_0133_jpg.rf.f33e5bd26a4bc08db0792146b261c8a7__original.jpg",
+        "rotation": "vid8_0133_jpg.rf.f33e5bd26a4bc08db0792146b261c8a7__rotation.jpg",
+        "blur": "vid8_0133_jpg.rf.f33e5bd26a4bc08db0792146b261c8a7__blur.jpg",
+        "brightness": "vid8_0133_jpg.rf.f33e5bd26a4bc08db0792146b261c8a7__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0584394386455493
+    },
+    {
+      "source_image": "vid8_0134_jpg.rf.1c9c51a930299a49f326777e1ce60132.jpg",
+      "variants": {
+        "original": "vid8_0134_jpg.rf.1c9c51a930299a49f326777e1ce60132__original.jpg",
+        "rotation": "vid8_0134_jpg.rf.1c9c51a930299a49f326777e1ce60132__rotation.jpg",
+        "blur": "vid8_0134_jpg.rf.1c9c51a930299a49f326777e1ce60132__blur.jpg",
+        "brightness": "vid8_0134_jpg.rf.1c9c51a930299a49f326777e1ce60132__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8896308511904631
+    },
+    {
+      "source_image": "vid8_0137_jpg.rf.568d1e52e5d6521ac677014d0f7b28ea.jpg",
+      "variants": {
+        "original": "vid8_0137_jpg.rf.568d1e52e5d6521ac677014d0f7b28ea__original.jpg",
+        "rotation": "vid8_0137_jpg.rf.568d1e52e5d6521ac677014d0f7b28ea__rotation.jpg",
+        "blur": "vid8_0137_jpg.rf.568d1e52e5d6521ac677014d0f7b28ea__blur.jpg",
+        "brightness": "vid8_0137_jpg.rf.568d1e52e5d6521ac677014d0f7b28ea__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.067714688481428
+    },
+    {
+      "source_image": "vid8_0138_jpg.rf.b2e600afec40ee7cd936bf214ac6516b.jpg",
+      "variants": {
+        "original": "vid8_0138_jpg.rf.b2e600afec40ee7cd936bf214ac6516b__original.jpg",
+        "rotation": "vid8_0138_jpg.rf.b2e600afec40ee7cd936bf214ac6516b__rotation.jpg",
+        "blur": "vid8_0138_jpg.rf.b2e600afec40ee7cd936bf214ac6516b__blur.jpg",
+        "brightness": "vid8_0138_jpg.rf.b2e600afec40ee7cd936bf214ac6516b__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 13.078194681018783,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8912223790113406
+    },
+    {
+      "source_image": "vid8_0139_jpg.rf.0791e4303215eddc7cd8671e3172df12.jpg",
+      "variants": {
+        "original": "vid8_0139_jpg.rf.0791e4303215eddc7cd8671e3172df12__original.jpg",
+        "rotation": "vid8_0139_jpg.rf.0791e4303215eddc7cd8671e3172df12__rotation.jpg",
+        "blur": "vid8_0139_jpg.rf.0791e4303215eddc7cd8671e3172df12__blur.jpg",
+        "brightness": "vid8_0139_jpg.rf.0791e4303215eddc7cd8671e3172df12__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0281046013399062
+    },
+    {
+      "source_image": "vid8_0142_jpg.rf.b5431b64a22c068c71fd9febd596e4d9.jpg",
+      "variants": {
+        "original": "vid8_0142_jpg.rf.b5431b64a22c068c71fd9febd596e4d9__original.jpg",
+        "rotation": "vid8_0142_jpg.rf.b5431b64a22c068c71fd9febd596e4d9__rotation.jpg",
+        "blur": "vid8_0142_jpg.rf.b5431b64a22c068c71fd9febd596e4d9__blur.jpg",
+        "brightness": "vid8_0142_jpg.rf.b5431b64a22c068c71fd9febd596e4d9__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0885344516949256
+    },
+    {
+      "source_image": "vid8_0148_jpg.rf.7ca1c6ecdb14ce712be022b12bef095c.jpg",
+      "variants": {
+        "original": "vid8_0148_jpg.rf.7ca1c6ecdb14ce712be022b12bef095c__original.jpg",
+        "rotation": "vid8_0148_jpg.rf.7ca1c6ecdb14ce712be022b12bef095c__rotation.jpg",
+        "blur": "vid8_0148_jpg.rf.7ca1c6ecdb14ce712be022b12bef095c__blur.jpg",
+        "brightness": "vid8_0148_jpg.rf.7ca1c6ecdb14ce712be022b12bef095c__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0270227686074926
+    },
+    {
+      "source_image": "vid8_0149_jpg.rf.31226811f48c5691ec744121f6b1cae7.jpg",
+      "variants": {
+        "original": "vid8_0149_jpg.rf.31226811f48c5691ec744121f6b1cae7__original.jpg",
+        "rotation": "vid8_0149_jpg.rf.31226811f48c5691ec744121f6b1cae7__rotation.jpg",
+        "blur": "vid8_0149_jpg.rf.31226811f48c5691ec744121f6b1cae7__blur.jpg",
+        "brightness": "vid8_0149_jpg.rf.31226811f48c5691ec744121f6b1cae7__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 3.4849710007236396,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9013873912278366
+    },
+    {
+      "source_image": "vid8_0153_jpg.rf.f9eb23f95615f453b25db5bc7a72d056.jpg",
+      "variants": {
+        "original": "vid8_0153_jpg.rf.f9eb23f95615f453b25db5bc7a72d056__original.jpg",
+        "rotation": "vid8_0153_jpg.rf.f9eb23f95615f453b25db5bc7a72d056__rotation.jpg",
+        "blur": "vid8_0153_jpg.rf.f9eb23f95615f453b25db5bc7a72d056__blur.jpg",
+        "brightness": "vid8_0153_jpg.rf.f9eb23f95615f453b25db5bc7a72d056__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 2.1729154210154924,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.006789532653937
+    },
+    {
+      "source_image": "vid8_0154_jpg.rf.dc736f95e5a28e7aaf17dd516ef9f21e.jpg",
+      "variants": {
+        "original": "vid8_0154_jpg.rf.dc736f95e5a28e7aaf17dd516ef9f21e__original.jpg",
+        "rotation": "vid8_0154_jpg.rf.dc736f95e5a28e7aaf17dd516ef9f21e__rotation.jpg",
+        "blur": "vid8_0154_jpg.rf.dc736f95e5a28e7aaf17dd516ef9f21e__blur.jpg",
+        "brightness": "vid8_0154_jpg.rf.dc736f95e5a28e7aaf17dd516ef9f21e__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.08977341495362
+    },
+    {
+      "source_image": "vid8_0157_jpg.rf.8198a5fcf1d2ac5389f094386bd857e2.jpg",
+      "variants": {
+        "original": "vid8_0157_jpg.rf.8198a5fcf1d2ac5389f094386bd857e2__original.jpg",
+        "rotation": "vid8_0157_jpg.rf.8198a5fcf1d2ac5389f094386bd857e2__rotation.jpg",
+        "blur": "vid8_0157_jpg.rf.8198a5fcf1d2ac5389f094386bd857e2__blur.jpg",
+        "brightness": "vid8_0157_jpg.rf.8198a5fcf1d2ac5389f094386bd857e2__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 2.987803245678368,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8859200765503368
+    },
+    {
+      "source_image": "vid8_0161_jpg.rf.3314ec7ff92a925b0a68fa553332ce1b.jpg",
+      "variants": {
+        "original": "vid8_0161_jpg.rf.3314ec7ff92a925b0a68fa553332ce1b__original.jpg",
+        "rotation": "vid8_0161_jpg.rf.3314ec7ff92a925b0a68fa553332ce1b__rotation.jpg",
+        "blur": "vid8_0161_jpg.rf.3314ec7ff92a925b0a68fa553332ce1b__blur.jpg",
+        "brightness": "vid8_0161_jpg.rf.3314ec7ff92a925b0a68fa553332ce1b__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -12.368729642676948,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0473589855121583
+    },
+    {
+      "source_image": "vid8_0202_jpg.rf.08f33e14a9dff768bfb080ef9274e026.jpg",
+      "variants": {
+        "original": "vid8_0202_jpg.rf.08f33e14a9dff768bfb080ef9274e026__original.jpg",
+        "rotation": "vid8_0202_jpg.rf.08f33e14a9dff768bfb080ef9274e026__rotation.jpg",
+        "blur": "vid8_0202_jpg.rf.08f33e14a9dff768bfb080ef9274e026__blur.jpg",
+        "brightness": "vid8_0202_jpg.rf.08f33e14a9dff768bfb080ef9274e026__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 8.229642484255297,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9500913274984714
+    },
+    {
+      "source_image": "vid8_0203_jpg.rf.45a5830297e45083adacaf978d17576f.jpg",
+      "variants": {
+        "original": "vid8_0203_jpg.rf.45a5830297e45083adacaf978d17576f__original.jpg",
+        "rotation": "vid8_0203_jpg.rf.45a5830297e45083adacaf978d17576f__rotation.jpg",
+        "blur": "vid8_0203_jpg.rf.45a5830297e45083adacaf978d17576f__blur.jpg",
+        "brightness": "vid8_0203_jpg.rf.45a5830297e45083adacaf978d17576f__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0787596441211957
+    },
+    {
+      "source_image": "vid8_0212_jpg.rf.e4aaab082da94a3e235217753bbfe3d4.jpg",
+      "variants": {
+        "original": "vid8_0212_jpg.rf.e4aaab082da94a3e235217753bbfe3d4__original.jpg",
+        "rotation": "vid8_0212_jpg.rf.e4aaab082da94a3e235217753bbfe3d4__rotation.jpg",
+        "blur": "vid8_0212_jpg.rf.e4aaab082da94a3e235217753bbfe3d4__blur.jpg",
+        "brightness": "vid8_0212_jpg.rf.e4aaab082da94a3e235217753bbfe3d4__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -4.07423946683838,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8972834945874999
+    },
+    {
+      "source_image": "vid8_0213_jpg.rf.0a8be48d192ad48efc32f82455d13614.jpg",
+      "variants": {
+        "original": "vid8_0213_jpg.rf.0a8be48d192ad48efc32f82455d13614__original.jpg",
+        "rotation": "vid8_0213_jpg.rf.0a8be48d192ad48efc32f82455d13614__rotation.jpg",
+        "blur": "vid8_0213_jpg.rf.0a8be48d192ad48efc32f82455d13614__blur.jpg",
+        "brightness": "vid8_0213_jpg.rf.0a8be48d192ad48efc32f82455d13614__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 13.083823901272321,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9813712111596259
+    },
+    {
+      "source_image": "vid8_0218_jpg.rf.ebd3eb72c814ae031e4ce3fe4fc92d90.jpg",
+      "variants": {
+        "original": "vid8_0218_jpg.rf.ebd3eb72c814ae031e4ce3fe4fc92d90__original.jpg",
+        "rotation": "vid8_0218_jpg.rf.ebd3eb72c814ae031e4ce3fe4fc92d90__rotation.jpg",
+        "blur": "vid8_0218_jpg.rf.ebd3eb72c814ae031e4ce3fe4fc92d90__blur.jpg",
+        "brightness": "vid8_0218_jpg.rf.ebd3eb72c814ae031e4ce3fe4fc92d90__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 6.890571260321337,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.1308419960515386
+    },
+    {
+      "source_image": "vid8_0222_jpg.rf.7fc219c6baa9fd90f3490a3de140e370.jpg",
+      "variants": {
+        "original": "vid8_0222_jpg.rf.7fc219c6baa9fd90f3490a3de140e370__original.jpg",
+        "rotation": "vid8_0222_jpg.rf.7fc219c6baa9fd90f3490a3de140e370__rotation.jpg",
+        "blur": "vid8_0222_jpg.rf.7fc219c6baa9fd90f3490a3de140e370__blur.jpg",
+        "brightness": "vid8_0222_jpg.rf.7fc219c6baa9fd90f3490a3de140e370__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9938108692373621
+    },
+    {
+      "source_image": "vid8_0224_jpg.rf.d7352436dcddcc9a5a399640ba86a688.jpg",
+      "variants": {
+        "original": "vid8_0224_jpg.rf.d7352436dcddcc9a5a399640ba86a688__original.jpg",
+        "rotation": "vid8_0224_jpg.rf.d7352436dcddcc9a5a399640ba86a688__rotation.jpg",
+        "blur": "vid8_0224_jpg.rf.d7352436dcddcc9a5a399640ba86a688__blur.jpg",
+        "brightness": "vid8_0224_jpg.rf.d7352436dcddcc9a5a399640ba86a688__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 14.598946347729662,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.1353583980011521
+    },
+    {
+      "source_image": "vid8_0225_jpg.rf.583a2c5b211221699931e1cd3ea740f5.jpg",
+      "variants": {
+        "original": "vid8_0225_jpg.rf.583a2c5b211221699931e1cd3ea740f5__original.jpg",
+        "rotation": "vid8_0225_jpg.rf.583a2c5b211221699931e1cd3ea740f5__rotation.jpg",
+        "blur": "vid8_0225_jpg.rf.583a2c5b211221699931e1cd3ea740f5__blur.jpg",
+        "brightness": "vid8_0225_jpg.rf.583a2c5b211221699931e1cd3ea740f5__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 10.516010375723479,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.0411221651973621
+    },
+    {
+      "source_image": "vid8_0226_jpg.rf.7cad949c1e901b4dab8715c244f66f05.jpg",
+      "variants": {
+        "original": "vid8_0226_jpg.rf.7cad949c1e901b4dab8715c244f66f05__original.jpg",
+        "rotation": "vid8_0226_jpg.rf.7cad949c1e901b4dab8715c244f66f05__rotation.jpg",
+        "blur": "vid8_0226_jpg.rf.7cad949c1e901b4dab8715c244f66f05__blur.jpg",
+        "brightness": "vid8_0226_jpg.rf.7cad949c1e901b4dab8715c244f66f05__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 2.64773999907662,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8536908057665809
+    },
+    {
+      "source_image": "vid8_0234_jpg.rf.f32513fd693568f73ee32e82986d8cdb.jpg",
+      "variants": {
+        "original": "vid8_0234_jpg.rf.f32513fd693568f73ee32e82986d8cdb__original.jpg",
+        "rotation": "vid8_0234_jpg.rf.f32513fd693568f73ee32e82986d8cdb__rotation.jpg",
+        "blur": "vid8_0234_jpg.rf.f32513fd693568f73ee32e82986d8cdb__blur.jpg",
+        "brightness": "vid8_0234_jpg.rf.f32513fd693568f73ee32e82986d8cdb__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 9.761985335889634,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9386077076032269
+    },
+    {
+      "source_image": "vid8_0240_jpg.rf.2936de751dc7c2811fe662d84b32ebd2.jpg",
+      "variants": {
+        "original": "vid8_0240_jpg.rf.2936de751dc7c2811fe662d84b32ebd2__original.jpg",
+        "rotation": "vid8_0240_jpg.rf.2936de751dc7c2811fe662d84b32ebd2__rotation.jpg",
+        "blur": "vid8_0240_jpg.rf.2936de751dc7c2811fe662d84b32ebd2__blur.jpg",
+        "brightness": "vid8_0240_jpg.rf.2936de751dc7c2811fe662d84b32ebd2__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -1.7305761879632051,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.1255325686546662
+    },
+    {
+      "source_image": "vid8_0245_jpg.rf.e913a7e09de65902f637ef2a0335697e.jpg",
+      "variants": {
+        "original": "vid8_0245_jpg.rf.e913a7e09de65902f637ef2a0335697e__original.jpg",
+        "rotation": "vid8_0245_jpg.rf.e913a7e09de65902f637ef2a0335697e__rotation.jpg",
+        "blur": "vid8_0245_jpg.rf.e913a7e09de65902f637ef2a0335697e__blur.jpg",
+        "brightness": "vid8_0245_jpg.rf.e913a7e09de65902f637ef2a0335697e__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.8831765232988331
+    },
+    {
+      "source_image": "vid8_0249_jpg.rf.1bd69a245ebbe2c3a36704ea812c2cdc.jpg",
+      "variants": {
+        "original": "vid8_0249_jpg.rf.1bd69a245ebbe2c3a36704ea812c2cdc__original.jpg",
+        "rotation": "vid8_0249_jpg.rf.1bd69a245ebbe2c3a36704ea812c2cdc__rotation.jpg",
+        "blur": "vid8_0249_jpg.rf.1bd69a245ebbe2c3a36704ea812c2cdc__blur.jpg",
+        "brightness": "vid8_0249_jpg.rf.1bd69a245ebbe2c3a36704ea812c2cdc__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9351725313592116
+    },
+    {
+      "source_image": "vid8_0251_jpg.rf.99fcd74a6b991292eb92683a423a2921.jpg",
+      "variants": {
+        "original": "vid8_0251_jpg.rf.99fcd74a6b991292eb92683a423a2921__original.jpg",
+        "rotation": "vid8_0251_jpg.rf.99fcd74a6b991292eb92683a423a2921__rotation.jpg",
+        "blur": "vid8_0251_jpg.rf.99fcd74a6b991292eb92683a423a2921__blur.jpg",
+        "brightness": "vid8_0251_jpg.rf.99fcd74a6b991292eb92683a423a2921__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8819258595614148
+    },
+    {
+      "source_image": "vid8_0279_jpg.rf.def2a8f20a3f389d08b9b4745badd650.jpg",
+      "variants": {
+        "original": "vid8_0279_jpg.rf.def2a8f20a3f389d08b9b4745badd650__original.jpg",
+        "rotation": "vid8_0279_jpg.rf.def2a8f20a3f389d08b9b4745badd650__rotation.jpg",
+        "blur": "vid8_0279_jpg.rf.def2a8f20a3f389d08b9b4745badd650__blur.jpg",
+        "brightness": "vid8_0279_jpg.rf.def2a8f20a3f389d08b9b4745badd650__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.045037504667639
+    },
+    {
+      "source_image": "vid8_0287_jpg.rf.d600fac61198d5c0d26d37072c220175.jpg",
+      "variants": {
+        "original": "vid8_0287_jpg.rf.d600fac61198d5c0d26d37072c220175__original.jpg",
+        "rotation": "vid8_0287_jpg.rf.d600fac61198d5c0d26d37072c220175__rotation.jpg",
+        "blur": "vid8_0287_jpg.rf.d600fac61198d5c0d26d37072c220175__blur.jpg",
+        "brightness": "vid8_0287_jpg.rf.d600fac61198d5c0d26d37072c220175__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": 11.911001966898759,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8586998509613408
+    },
+    {
+      "source_image": "vid8_0297_jpg.rf.e995938b35c9dd27b59ae12fbcbf0f04.jpg",
+      "variants": {
+        "original": "vid8_0297_jpg.rf.e995938b35c9dd27b59ae12fbcbf0f04__original.jpg",
+        "rotation": "vid8_0297_jpg.rf.e995938b35c9dd27b59ae12fbcbf0f04__rotation.jpg",
+        "blur": "vid8_0297_jpg.rf.e995938b35c9dd27b59ae12fbcbf0f04__blur.jpg",
+        "brightness": "vid8_0297_jpg.rf.e995938b35c9dd27b59ae12fbcbf0f04__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -10.70934374500095,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.9094612681638693
+    },
+    {
+      "source_image": "vid8_0300_jpg.rf.10d3b7010e0be77caa687394072174b4.jpg",
+      "variants": {
+        "original": "vid8_0300_jpg.rf.10d3b7010e0be77caa687394072174b4__original.jpg",
+        "rotation": "vid8_0300_jpg.rf.10d3b7010e0be77caa687394072174b4__rotation.jpg",
+        "blur": "vid8_0300_jpg.rf.10d3b7010e0be77caa687394072174b4__blur.jpg",
+        "brightness": "vid8_0300_jpg.rf.10d3b7010e0be77caa687394072174b4__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 1.046880711798247
+    },
+    {
+      "source_image": "vid8_0301_jpg.rf.cc935148881e83d52d2cbb87082e2ef1.jpg",
+      "variants": {
+        "original": "vid8_0301_jpg.rf.cc935148881e83d52d2cbb87082e2ef1__original.jpg",
+        "rotation": "vid8_0301_jpg.rf.cc935148881e83d52d2cbb87082e2ef1__rotation.jpg",
+        "blur": "vid8_0301_jpg.rf.cc935148881e83d52d2cbb87082e2ef1__blur.jpg",
+        "brightness": "vid8_0301_jpg.rf.cc935148881e83d52d2cbb87082e2ef1__brightness.jpg"
+      },
+      "rotation_kind": "mild",
+      "rotation_angle_degrees": -14.837104976138987,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0317775532943183
+    },
+    {
+      "source_image": "vid8_0308_jpg.rf.97b633c9f723b8b1ccae817b2170e3e4.jpg",
+      "variants": {
+        "original": "vid8_0308_jpg.rf.97b633c9f723b8b1ccae817b2170e3e4__original.jpg",
+        "rotation": "vid8_0308_jpg.rf.97b633c9f723b8b1ccae817b2170e3e4__rotation.jpg",
+        "blur": "vid8_0308_jpg.rf.97b633c9f723b8b1ccae817b2170e3e4__blur.jpg",
+        "brightness": "vid8_0308_jpg.rf.97b633c9f723b8b1ccae817b2170e3e4__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 0.9215658461882165
+    },
+    {
+      "source_image": "vid8_0314_jpg.rf.38ccfc29b2c48f1dc9a9ea577d765c06.jpg",
+      "variants": {
+        "original": "vid8_0314_jpg.rf.38ccfc29b2c48f1dc9a9ea577d765c06__original.jpg",
+        "rotation": "vid8_0314_jpg.rf.38ccfc29b2c48f1dc9a9ea577d765c06__rotation.jpg",
+        "blur": "vid8_0314_jpg.rf.38ccfc29b2c48f1dc9a9ea577d765c06__blur.jpg",
+        "brightness": "vid8_0314_jpg.rf.38ccfc29b2c48f1dc9a9ea577d765c06__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0902891560925028
+    },
+    {
+      "source_image": "vid8_0319_jpg.rf.29c20ca621a927aeaed423b30d84e03d.jpg",
+      "variants": {
+        "original": "vid8_0319_jpg.rf.29c20ca621a927aeaed423b30d84e03d__original.jpg",
+        "rotation": "vid8_0319_jpg.rf.29c20ca621a927aeaed423b30d84e03d__rotation.jpg",
+        "blur": "vid8_0319_jpg.rf.29c20ca621a927aeaed423b30d84e03d__blur.jpg",
+        "brightness": "vid8_0319_jpg.rf.29c20ca621a927aeaed423b30d84e03d__brightness.jpg"
+      },
+      "rotation_kind": "ccw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        3,
+        3
+      ],
+      "brightness_factor": 1.0816325197313141
+    },
+    {
+      "source_image": "vid8_0323_jpg.rf.448796b8e9920e85fbd89656b07cacb7.jpg",
+      "variants": {
+        "original": "vid8_0323_jpg.rf.448796b8e9920e85fbd89656b07cacb7__original.jpg",
+        "rotation": "vid8_0323_jpg.rf.448796b8e9920e85fbd89656b07cacb7__rotation.jpg",
+        "blur": "vid8_0323_jpg.rf.448796b8e9920e85fbd89656b07cacb7__blur.jpg",
+        "brightness": "vid8_0323_jpg.rf.448796b8e9920e85fbd89656b07cacb7__brightness.jpg"
+      },
+      "rotation_kind": "cw90",
+      "rotation_angle_degrees": null,
+      "blur_kernel": [
+        5,
+        5
+      ],
+      "brightness_factor": 0.8620453898641199
+    }
+  ]
+}
