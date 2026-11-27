@@ -1,8 +1,0 @@
-{
-  "selection_metric": "validation F1",
-  "epoch": 58,
-  "precision": 0.18438,
-  "recall": 0.16842,
-  "f1": 0.17603899999999997,
-  "checkpoint": "/mnt/home/rifqicahyono/experiments/pothole_yolo11/runs/grouped_cv_baseline_rgb/baseline_fold1/weights/best_f1.pt"
-}

@@ -1,3 +1,0 @@
-raw_source_name,occurrences,image_names,current_splits,note
-frame_036_jpg,2,frame_036_jpg.rf.3824b1074f2455f1f79554ae38137df4.jpg | frame_036_jpg.rf.c86a35f6e5523d818b8044b67bd8e7e2.jpg,train | train,Same pre-Roboflow name; verify whether files came from different sources.
-frame_037_jpg,2,frame_037_jpg.rf.1bb1ef1d099f0d418bd82da764964c64.jpg | frame_037_jpg.rf.db01bfd8529ab100287a941cc0d9ccb0.jpg,train | train,Same pre-Roboflow name; verify whether files came from different sources.
