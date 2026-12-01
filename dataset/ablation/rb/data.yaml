@@ -1,0 +1,6 @@
+train: train/images
+val: ../../original/valid/images
+test: ../../original/test/images
+nc: 1
+names:
+- pothole

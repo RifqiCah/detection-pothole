@@ -21,7 +21,7 @@ python3 run_comparative_experiment.py --freeze 23 --only baseline --project runs
 
 ## Paper-aligned brightness experiment
 
-To isolate the brightness definition while retaining the existing 90° rotation and 3×3/5×5 Gaussian blur, use `paper_brightness15`. It creates a separate `dataset_augmented_brightness15/` dataset and applies a multiplicative brightness factor sampled uniformly from `0.85` to `1.15` (−15% to +15%). Existing generated datasets and runs are not replaced.
+To isolate the brightness definition while retaining the existing 90° rotation and 3×3/5×5 Gaussian blur, use `paper_brightness15`. It creates a separate `dataset/augmented/brightness15/` dataset and applies a multiplicative brightness factor sampled uniformly from `0.85` to `1.15` (−15% to +15%). Existing generated datasets and runs are not replaced.
 
 ```bash
 python3 run_comparative_experiment.py \
@@ -45,7 +45,7 @@ Run it from the project directory after activating the Python environment contai
 python3 run_comparative_experiment.py
 ```
 
-For the first run, the script creates `dataset_augmented/` and `dataset_augmented.yaml`. To deliberately replace that generated dataset after changing a transform, run:
+For the first run, the script creates `dataset/augmented/balanced_offset/`. To deliberately replace that generated dataset after changing a transform, run:
 
 ```bash
 python3 run_comparative_experiment.py --rebuild-augmented-dataset
@@ -54,7 +54,7 @@ python3 run_comparative_experiment.py --rebuild-augmented-dataset
 To run from tmux with a persistent log:
 
 ```bash
-tmux new-session -s pothole-comparison 'python3 run_comparative_experiment.py 2>&1 | tee comparative_train.log'
+tmux new-session -s pothole-comparison 'python3 run_comparative_experiment.py 2>&1 | tee logs/comparative_train.log'
 ```
 
 Results are written to `runs/comparative/comparison_summary.csv` and `.json`. Each selected model is evaluated on the untouched **test** split. The summary contains IoU, precision, recall, and F1; mean IoU is calculated from true-positive greedy matches at confidence 0.25 / IoU threshold 0.50.

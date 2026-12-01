@@ -37,12 +37,12 @@ import run_comparative_experiment as comparative
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-ABLATION_DATA_ROOT = PROJECT_ROOT / "datasets_ablation"
+ABLATION_DATA_ROOT = PROJECT_ROOT / "dataset" / "ablation"
 DEFAULT_PROJECT = PROJECT_ROOT / "runs" / "ablation_study"
 EXISTING_RGB_SUMMARY = (
     PROJECT_ROOT / "runs" / "comparative_mixed_rotation" / "augmented_job" / "comparison_summary.json"
 )
-EXISTING_RGB_DATASET = PROJECT_ROOT / "dataset_augmented_mixed_rotation"
+EXISTING_RGB_DATASET = comparative.MIXED_ROTATION_ROOT
 
 CONFIGURATIONS: dict[str, frozenset[str]] = {
     "c0": frozenset(),
@@ -85,7 +85,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--rebuild-datasets",
         action="store_true",
-        help="Recreate only datasets_ablation; previous training results are not removed.",
+        help="Recreate only dataset/ablation; previous training results are not removed.",
     )
     parser.add_argument(
         "--prepare-only",
@@ -116,7 +116,7 @@ def write_image(path: Path, image: np.ndarray) -> None:
 
 def safe_rebuild_ablation_datasets() -> None:
     resolved = ABLATION_DATA_ROOT.resolve()
-    if resolved.parent != PROJECT_ROOT.resolve() or resolved.name != "datasets_ablation":
+    if resolved.parent != (PROJECT_ROOT / "dataset").resolve() or resolved.name != "ablation":
         raise RuntimeError(f"Refusing to remove unexpected directory: {resolved}")
     shutil.rmtree(resolved)
 
@@ -124,7 +124,7 @@ def safe_rebuild_ablation_datasets() -> None:
 def build_variant_cache(seed: int) -> dict[str, Any]:
     """Generate exactly the R/G/B variants used by the existing RGB seed."""
     source_config = comparative.load_source_config()
-    source_root = Path(source_config["path"]).expanduser().resolve()
+    source_root = comparative.SOURCE_DATA_ROOT
     source_images = source_root / "train" / "images"
     source_labels = source_root / "train" / "labels"
     files = comparative.image_files(source_images)
@@ -332,12 +332,11 @@ def build_configuration_dataset(
                 destination_labels / f"{Path(destination_name).stem}.txt",
             )
 
-    source_root = Path(source_config["path"]).expanduser().resolve()
+    source_root = comparative.SOURCE_DATA_ROOT
     data = {
-        "path": str(config_root.resolve()),
         "train": "train/images",
-        "val": str((source_root / "valid" / "images").resolve()),
-        "test": str((source_root / "test" / "images").resolve()),
+        "val": Path("..", "..", "original", "valid", "images").as_posix(),
+        "test": Path("..", "..", "original", "test", "images").as_posix(),
         "nc": source_config.get("nc", len(source_config["names"])),
         "names": source_config["names"],
     }
@@ -371,7 +370,7 @@ def prepare_datasets(args: argparse.Namespace) -> dict[str, Path]:
     ABLATION_DATA_ROOT.mkdir(parents=True, exist_ok=True)
 
     source_config = comparative.load_source_config()
-    source_root = Path(source_config["path"]).expanduser().resolve()
+    source_root = comparative.SOURCE_DATA_ROOT
     source_labels = source_root / "train" / "labels"
     source_images = comparative.image_files(source_root / "train" / "images")
     source_objects = count_objects(source_labels)

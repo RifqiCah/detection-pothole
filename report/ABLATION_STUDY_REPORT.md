@@ -46,7 +46,7 @@ Eksperimen dirancang untuk menjawab pertanyaan berikut:
 
 ## 3. Dataset sumber
 
-Konfigurasi sumber menggunakan `dataset/data.yaml` dengan satu kelas objek,
+Konfigurasi sumber menggunakan `dataset/original/data.yaml` dengan satu kelas objek,
 yaitu `pothole`.
 
 | Split | Jumlah gambar | Jumlah label | Jumlah objek pothole | Fungsi |
@@ -579,10 +579,10 @@ objek, atau ketepatan lokalisasi bounding box.
 | Artefak | Lokasi |
 | --- | --- |
 | Script studi ablasi | `run_ablation_experiment.py` |
-| Dataset konfigurasi | `datasets_ablation/` |
-| Cache varian transformasi | `datasets_ablation/_variant_cache/` |
-| Manifest transformasi | `datasets_ablation/_variant_cache/variant_manifest.json` |
-| Log eksperimen | `ablation_retry.log` |
+| Dataset konfigurasi | `dataset/ablation/` |
+| Cache varian transformasi | `dataset/ablation/_variant_cache/` |
+| Manifest transformasi | `dataset/ablation/_variant_cache/variant_manifest.json` |
+| Log eksperimen | `logs/ablation_retry.log` |
 | Ringkasan JSON | `runs/ablation_study_retry/ablation_summary.json` |
 | Ringkasan CSV | `runs/ablation_study_retry/ablation_summary.csv` |
 | Model C0 | `runs/ablation_study_retry/ablation_c0/weights/best_f1.pt` |

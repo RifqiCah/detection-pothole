@@ -3,6 +3,8 @@ venv/
 __pycache__/
 *.py[cod]
 *.cache
+~$*.xlsx
+/Manualisasi_Pothole_Baseline_Augmented.xlsx
 .pytest_cache/
 .mypy_cache/
 .ipynb_checkpoints/

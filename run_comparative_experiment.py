@@ -25,13 +25,15 @@ from ultralytics import YOLO
 
 
 PROJECT_ROOT = Path(__file__).resolve().parent
-SOURCE_DATA_YAML = PROJECT_ROOT / "dataset" / "data.yaml"
-AUGMENTED_ROOT = PROJECT_ROOT / "dataset_augmented"
-AUGMENTED_DATA_YAML = PROJECT_ROOT / "dataset_augmented.yaml"
-PAPER_BRIGHTNESS_ROOT = PROJECT_ROOT / "dataset_augmented_brightness15"
-PAPER_BRIGHTNESS_DATA_YAML = PROJECT_ROOT / "dataset_augmented_brightness15.yaml"
-MIXED_ROTATION_ROOT = PROJECT_ROOT / "dataset_augmented_mixed_rotation"
-MIXED_ROTATION_DATA_YAML = PROJECT_ROOT / "dataset_augmented_mixed_rotation.yaml"
+DATASET_ROOT = PROJECT_ROOT / "dataset"
+SOURCE_DATA_ROOT = DATASET_ROOT / "original"
+SOURCE_DATA_YAML = SOURCE_DATA_ROOT / "data.yaml"
+AUGMENTED_ROOT = DATASET_ROOT / "augmented" / "balanced_offset"
+AUGMENTED_DATA_YAML = AUGMENTED_ROOT / "data.yaml"
+PAPER_BRIGHTNESS_ROOT = DATASET_ROOT / "augmented" / "brightness15"
+PAPER_BRIGHTNESS_DATA_YAML = PAPER_BRIGHTNESS_ROOT / "data.yaml"
+MIXED_ROTATION_ROOT = DATASET_ROOT / "augmented" / "mixed_rotation"
+MIXED_ROTATION_DATA_YAML = MIXED_ROTATION_ROOT / "data.yaml"
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 
 
@@ -207,7 +209,7 @@ def safe_rebuild_augmented_dataset(augmented_root: Path) -> None:
         PAPER_BRIGHTNESS_ROOT.resolve(),
         MIXED_ROTATION_ROOT.resolve(),
     }
-    if resolved_root.parent != PROJECT_ROOT.resolve() or resolved_root not in allowed_roots:
+    if resolved_root.parent != (DATASET_ROOT / "augmented").resolve() or resolved_root not in allowed_roots:
         raise RuntimeError(f"Refusing to remove unexpected directory: {resolved_root}")
     shutil.rmtree(resolved_root)
 
@@ -216,11 +218,13 @@ def prepare_augmented_dataset(rebuild: bool, seed: int, profile: str) -> Path:
     """Create an offline, train-only augmented dataset and its YAML config."""
     augmented_root, augmented_data_yaml = augmented_paths(profile)
     source_config = load_source_config()
-    source_root = Path(source_config["path"]).expanduser().resolve()
+    source_root = SOURCE_DATA_ROOT
     source_images = source_root / "train" / "images"
     source_labels = source_root / "train" / "labels"
     if not source_images.is_dir() or not source_labels.is_dir():
-        raise FileNotFoundError("Folder dataset/train/images atau dataset/train/labels tidak ditemukan.")
+        raise FileNotFoundError(
+            "Folder dataset/original/train/images atau dataset/original/train/labels tidak ditemukan."
+        )
 
     if augmented_root.exists():
         if rebuild:
@@ -317,11 +321,10 @@ def prepare_augmented_dataset(rebuild: bool, seed: int, profile: str) -> Path:
         shutil.copy2(label_path, destination_labels / f"{image_path.stem}__brightness.txt")
 
     augmented_config = {
-        "path": str(augmented_root.resolve()),
         "train": "train/images",
         # Validation and test remain the original, untouched splits.
-        "val": str((source_root / "valid" / "images").resolve()),
-        "test": str((source_root / "test" / "images").resolve()),
+        "val": Path("..", "..", "original", "valid", "images").as_posix(),
+        "test": Path("..", "..", "original", "test", "images").as_posix(),
         "nc": source_config.get("nc", len(source_config["names"])),
         "names": source_config["names"],
     }
@@ -533,7 +536,7 @@ def run_experiment(name: str, data_yaml: Path, args: argparse.Namespace) -> dict
     recall = float(metrics.box.mr)
     f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
     source_config = load_source_config()
-    test_images = Path(source_config["path"]).expanduser().resolve() / "test" / "images"
+    test_images = SOURCE_DATA_ROOT / "test" / "images"
 
     return {
         "experiment": name,

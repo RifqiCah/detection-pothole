@@ -4,7 +4,8 @@ import torch
 from pathlib import Path
 
 # Konfigurasi
-DATA_YAML = Path("dataset/data.yaml").resolve()
+PROJECT_ROOT = Path(__file__).resolve().parent
+DATA_YAML = PROJECT_ROOT / "dataset" / "original" / "data.yaml"
 
 assert DATA_YAML.exists(), "File data.yaml tidak ditemukan!"
 assert torch.cuda.is_available(), "GPU CUDA tidak tersedia!"

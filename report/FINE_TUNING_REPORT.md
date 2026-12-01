@@ -11,7 +11,7 @@ Kedua eksperimen dimulai dari bobot `yolo11n.pt` pretrained COCO. Tidak ada laye
 
 ## 2. Dataset awal
 
-Konfigurasi sumber: `dataset/data.yaml`
+Konfigurasi sumber: `dataset/original/data.yaml`
 
 | Split | Jumlah citra | Jumlah label | Jumlah objek pothole | Digunakan untuk |
 | --- | ---: | ---: | ---: | --- |
@@ -246,11 +246,11 @@ runs/detect/runs/comparative_mixed_rotation/augmented_job/augmented_mixed_rotati
 | Artefak | Lokasi |
 | --- | --- |
 | Script eksperimen | `run_comparative_experiment.py` |
-| Dataset asli | `dataset/` |
-| Dataset augmented | `dataset_augmented_mixed_rotation/` |
-| Konfigurasi augmented | `dataset_augmented_mixed_rotation.yaml` |
-| Log baseline | `baseline_f1_train.log` |
-| Log augmented | `augmented_mixed_rotation_train.log` |
+| Dataset asli | `dataset/original/` |
+| Dataset augmented | `dataset/augmented/mixed_rotation/` |
+| Konfigurasi augmented | `dataset/augmented/mixed_rotation/data.yaml` |
+| Log baseline | `logs/baseline_f1_train.log` |
+| Log augmented | `logs/augmented_mixed_rotation_train.log` |
 | Summary baseline | `runs/comparative_f1/baseline_job/comparison_summary.json` |
 | Summary augmented | `runs/comparative_mixed_rotation/augmented_job/comparison_summary.json` |
 | Model baseline terpilih | `runs/detect/runs/comparative_f1/baseline_job/baseline/weights/best_f1.pt` |
