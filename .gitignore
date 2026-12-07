@@ -1,10 +1,39 @@
+﻿# Python environments and local dependencies
 .venv/
 venv/
+.deps/
 __pycache__/
 *.py[cod]
-*.cache
-~$*.xlsx
-/Manualisasi_Pothole_Baseline_Augmented.xlsx
 .pytest_cache/
 .mypy_cache/
 .ipynb_checkpoints/
+
+# Local tool configuration and tracking databases
+.yolo-config/
+mlruns/
+mlflow.db
+mlflow.db-*
+
+# Generated dataset images and labels (keep manifests and YAML files)
+/dataset/augmented/all_splits_grouped/*/images/
+/dataset/augmented/all_splits_grouped/*/labels/
+
+# New training outputs: preserve CSV/JSON/YAML metrics, ignore large artifacts
+/runs/**/*.pt
+/runs/**/*.pth
+/runs/**/*.onnx
+/runs/**/*.engine
+/runs/**/*.jpg
+/runs/**/*.jpeg
+/runs/**/*.png
+/runs/**/*.webp
+/runs/**/*.npy
+/runs/**/*.npz
+
+# Caches, logs, and temporary files
+*.cache
+*.log
+~$*.xlsx
+/Manualisasi_Pothole_Baseline_Augmented.xlsx
+.DS_Store
+Thumbs.db

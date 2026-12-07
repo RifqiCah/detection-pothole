@@ -505,7 +505,9 @@ def mean_matched_iou(model: YOLO, test_images: Path, args: argparse.Namespace) -
     return float(np.mean(matched_ious)) if matched_ious else None
 
 
-def run_experiment(name: str, data_yaml: Path, args: argparse.Namespace) -> dict[str, Any]:
+def run_experiment(
+    name: str, data_yaml: Path, args: argparse.Namespace, test_images: Path | None = None
+) -> dict[str, Any]:
     print(f"\n{'=' * 72}\nMemulai {name} menggunakan {data_yaml}\n{'=' * 72}")
     model = YOLO(args.model)  # New instance: both experiments start from identical pretrained weights.
     model.add_callback("on_model_save", save_best_f1_checkpoint)
@@ -535,8 +537,8 @@ def run_experiment(name: str, data_yaml: Path, args: argparse.Namespace) -> dict
     precision = float(metrics.box.mp)
     recall = float(metrics.box.mr)
     f1 = 2 * precision * recall / (precision + recall) if precision + recall else 0.0
-    source_config = load_source_config()
-    test_images = SOURCE_DATA_ROOT / "test" / "images"
+    if test_images is None:
+        test_images = SOURCE_DATA_ROOT / "test" / "images"
 
     return {
         "experiment": name,
